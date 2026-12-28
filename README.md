@@ -1,0 +1,75 @@
+# NotebookLM 自然語言練習：天山棉花
+
+用中文告訴 AI agent 想要什麼，由它操作 NotebookLM 製作報告、簡報和語音等素材。
+
+## 1. 安裝
+
+先下載專案，再從自動或手動安裝選一種。
+
+### 下載專案
+
+```bash
+git clone https://github.com/gemini960114/ai-workshop-notebooklm.git
+cd ai-workshop-notebooklm
+```
+
+沒有 `git` 的話，在 GitHub 頁面按 **Code → Download ZIP**，解壓縮後進入資料夾。
+
+### 自動安裝（推薦）
+
+在這個資料夾開啟 AI agent（例如 Claude Code），貼上：
+
+```text
+請在目前這個資料夾用 uv sync --locked 裝好環境，再安裝 Playwright 的 Chromium。
+專案已經有 pyproject.toml 和 uv.lock，不要重新執行 uv init 或 uv add。
+缺少的工具也一起安裝，需要我登入 Google 時再叫我，最後確認可以連線。
+```
+
+- AI agent 要先裝好，它才能幫你安裝其他東西。
+- 安裝過程會詢問是否允許執行指令，看過內容再同意。
+- 登入時會跳出瀏覽器，請**自己**輸入帳號密碼，不要把密碼告訴 AI。電腦已經登入過就會略過。
+
+### 手動安裝
+
+先安裝 `uv`（已經有就跳過），裝完重開終端機：
+
+| 系統    | 指令                                                |
+| ------- | --------------------------------------------------- |
+| Windows | `winget install astral-sh.uv`                     |
+| macOS   | `brew install uv`                                 |
+| Linux   | `curl -LsSf https://astral.sh/uv/install.sh \| sh` |
+
+再到這個資料夾執行，三種系統相同：
+
+```bash
+uv sync --locked
+uv run playwright install chromium
+uv run notebooklm login
+uv run notebooklm auth check --test
+```
+
+- 已經登入過的電腦，可以跳過 `login` 那行。
+- `uv sync --locked` 會照 `uv.lock` 安裝，每個人拿到的套件版本都相同。
+- Debian/Ubuntu 要在 `login` 之前多執行 `uv run playwright install-deps chromium`。
+- 遇到問題請看[安裝與登入指南](NotebookLM_安裝與登入指南.md)。
+
+## 2. 開始製作
+
+安裝完成後貼上：
+
+```text
+用 DEEPMIND.summary.original.txt 建立一本 NotebookLM 筆記本「天山棉花 203 天」，
+先檢查來源有沒有錯，再做一份給一般大眾看的重點報告。
+```
+
+接下來的簡報、語音和可編輯 PowerPoint，請看 [自然語言範例](NotebookLM_自然語言製作素材範例_天山棉花.md)。
+
+## 檔案說明
+
+| 檔案 | 用途 |
+| ----------------------------------------------------------------------------------------- | ------------------------------ |
+| [NotebookLM_安裝與登入指南.md](NotebookLM_安裝與登入指南.md) | 完整安裝說明、換帳號與日常維護 |
+| [NotebookLM_自然語言製作素材範例_天山棉花.md](NotebookLM_自然語言製作素材範例_天山棉花.md) | 每種素材的提示詞範例 |
+| `DEEPMIND.summary.original.txt` | 來源資料（種棉影片的 AI 摘要） |
+| `CLAUDE.md` | AI agent 自動讀取的規則 |
+| `output/` | 做好的素材（製作後才會出現） |

@@ -1,0 +1,26 @@
+# NotebookLM 產出的素材
+/output/
+
+# 製作過程中由 AI 產生的提示詞與查核規則
+/prompts/
+/rules.txt
+
+# Python 虛擬環境與快取
+.venv/
+__pycache__/
+*.py[cod]
+
+# 登入憑證與環境變數(避免誤傳)
+.env
+.env.*
+!.env.example
+storage_state.json
+client_secret*.json
+
+# 安裝方式 C2 下載的原始碼
+/notebooklm-py/
+
+# 系統暫存檔
+.DS_Store
+Thumbs.db
+desktop.ini
