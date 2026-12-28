@@ -64,6 +64,36 @@ const pages = (kind, n) => Array.from({ length: n }, (_, i) => f(`preview/${kind
 
 <p class="example-links"><a :href="f('infographic.png')" download="天山棉花資訊圖表.png">下載 PNG（4.9 MB）</a></p>
 
+## 心智圖
+
+四大主幹，點節點可以收合或展開。[怎麼做](./guide/charts-quiz#49-心智圖學習卡與測驗)
+
+<p class="example-links">
+  <a :href="f('mind-map.html')" target="_blank">開啟心智圖</a>
+  <a :href="f('mind-map.html')" download="天山棉花心智圖.html">下載網頁</a>
+  <a :href="f('mind-map.json')" download="天山棉花心智圖.json">下載原始 JSON</a>
+</p>
+
+## 學習卡
+
+40 張，點一下翻面看答案。[怎麼做](./guide/charts-quiz#49-心智圖學習卡與測驗)
+
+<p class="example-links">
+  <a :href="f('flashcards.html')" target="_blank">開啟學習卡</a>
+  <a :href="f('flashcards.html')" download="天山棉花學習卡.html">下載網頁</a>
+  <a :href="f('flashcards.json')" download="天山棉花學習卡.json">下載原始 JSON</a>
+</p>
+
+## 測驗
+
+10 題，有單選、複選、填空和簡答，作答後會顯示說明。[怎麼做](./guide/charts-quiz#49-心智圖學習卡與測驗)
+
+<p class="example-links">
+  <a :href="f('quiz.html')" target="_blank">開啟測驗</a>
+  <a :href="f('quiz.html')" download="天山棉花測驗.html">下載網頁</a>
+  <a :href="f('quiz.json')" download="天山棉花測驗.json">下載原始 JSON</a>
+</p>
+
 ## 影片
 
 水彩風格的說明影片「天山腳下的棉花奇蹟」，約 6 分半。[怎麼做](./guide/video-comic-web#410-影片摘要)

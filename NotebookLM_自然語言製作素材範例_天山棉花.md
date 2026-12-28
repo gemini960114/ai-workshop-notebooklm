@@ -238,6 +238,19 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 出一份附答案的測驗，確認大家有沒有看懂。
 ```
 
+#### 轉成可以直接打開的網頁
+
+這三種素材下載後多半是 JSON 檔，直接打開只會看到程式碼。把這段貼給 AI agent：
+
+```text
+把 output/ 裡的心智圖、學習卡和測驗 JSON，各轉成一個用瀏覽器就能打開的網頁。
+學習卡可以翻面，測驗可以作答並顯示說明。內容不要改，另存新檔，完成後檢查畫面。
+```
+
+這一步在自己的電腦上處理，不會用到 NotebookLM 額度。
+
+成品範例：[心智圖](https://gemini960114.github.io/ai-workshop-notebooklm/examples#心智圖)、[學習卡](https://gemini960114.github.io/ai-workshop-notebooklm/examples#學習卡)、[測驗](https://gemini960114.github.io/ai-workshop-notebooklm/examples#測驗)
+
 ### 4.10 影片摘要
 
 ```text

@@ -1,0 +1,725 @@
+{
+  "title": "\u65b0\u7586\u68c9\u82b1 \u5b78\u7fd2\u5361",
+  "cards": [
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u65b0\u7586\u5929\u5c71\u8173\u4e0b\u767e\u755d\u68c9\u82b1\u6311\u6230\u7684\u5b8c\u6574\u6642\u9593\u9031\u671f\u8207\u5929\u6578\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u81ea 3 \u6708 23 \u65e5\u64ad\u7a2e\u81f3 10 \u6708 12 \u65e5\u63a1\u6536\uff0c\u5171\u8a08 203 \u5929\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u5929\u5c71\u8173\u4e0b\u6311\u6230\u7a2e\u690d\u68c9\u82b1\u7684\u5730\u584a\u9762\u7a4d\u8207\u5c3a\u5bf8\u898f\u683c\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u9762\u7a4d\u70ba 100 \u755d\uff0c\u5bec\u7d04 100 \u516c\u5c3a\u3001\u9577\u8d85\u904e 500 \u516c\u5c3a\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "100 \u755d\u68c9\u7530\u6700\u521d\u8a2d\u5b9a\u7684\u7522\u91cf\u76ee\u6a19\u662f\u591a\u5c11\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u76ee\u6a19\u70ba\u755d\u7522 500 \u516c\u65a4\uff0f\u755d\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "100 \u755d\u68c9\u7530\u6700\u7d42\u904e\u78c5\u7684\u5be6\u969b\u7522\u91cf\u8207\u8a55\u7d1a\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u6700\u7d42\u904e\u78c5\u755d\u7522\u70ba 430 \u516c\u65a4\uff0f\u755d\uff0c\u4e26\u901a\u904e\u512a\u8cea\u68c9\u8a55\u7d1a\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u6700\u7d42\u904e\u78c5\u755d\u7522\uff08430 \u516c\u65a4\uff0f\u755d\uff09\u8207\u539f\u8a2d\u5b9a\u76ee\u6a19\u76f8\u5dee\u591a\u5c11\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u8ddd\u96e2\u76ee\u6a19 500 \u516c\u65a4\uff0f\u755d\u9084\u5dee 70 \u516c\u65a4\uff0f\u755d\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u5728\u63a1\u6536\u904e\u78c5\u524d\uff0c\u6839\u64da\u7530\u9593\u72c0\u6cc1\u9810\u4f30\u7684\u755d\u7522\u662f\u591a\u5c11\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u9810\u4f30\u755d\u7522\u70ba 420 \u516c\u65a4\uff0f\u755d\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u5718\u968a 100 \u755d\u68c9\u7530\u6700\u7d42\u63a1\u6536\u6253\u5305\u51fa\u591a\u5c11\u500b\u68c9\u6372\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u5171\u6536\u7a6b 17.5 \u500b\u68c9\u6372\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u63a1\u68c9\u6a5f\u5410\u51fa\u7684\u7b2c\u4e00\u500b\u68c9\u6372\u91cd\u91cf\u7d04\u70ba\u591a\u5c11\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u7b2c\u4e00\u500b\u68c9\u6372\u91cd\u91cf\u7d04\u70ba 2.5 \u516c\u5678\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u5354\u52a9\u6307\u5c0e\u5718\u968a\u7a2e\u690d\u68c9\u82b1\u7684\u7d93\u71df\u8005\u8001\u738b\u64c1\u6709\u591a\u5c11\u7a2e\u68c9\u7d93\u9a57\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u8ddf\u96a8\u7236\u89aa\u7a2e\u690d\u68c9\u82b1\u8fd1 20 \u5e74\u7684\u7d93\u9a57\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u68c9\u7530\u8cc7\u6df1\u6280\u8853\u54e1\u90ed\u5e2b\u5085\u7d2f\u7a4d\u4e86\u591a\u5c11\u5e74\u7684\u7a2e\u68c9\u6280\u8853\u8207\u7d93\u9a57\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u64c1\u6709\u5341\u5e7e\u5e74\u7684\u7a2e\u68c9\u5be6\u6230\u7d93\u9a57\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u65b0\u7586\u68c9\u82b1\u5e74\u7522\u91cf\u5360\u4e2d\u570b\u8207\u5168\u7403\u7684\u6bd4\u91cd\u5206\u5225\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u751f\u7522\u4e2d\u570b\u8d85\u4e5d\u6210\u3001\u5168\u7403\u7d04\u4e94\u5206\u4e4b\u4e00\u7684\u68c9\u82b1\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u4e00\u500b\u91cd\u7d04 2 \u516c\u5678\u7684\u68c9\u6372\u5927\u7d04\u53ef\u88fd\u4f5c\u591a\u5c11\u4ef6\u885b\u8863\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u5927\u7d04\u53ef\u88fd\u4f5c 700 \u591a\u4ef6\u885b\u8863\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "70 \u591a\u5e74\u524d\u65b0\u7586\u68c9\u82b1\u7684\u7e3d\u7522\u91cf\u8207\u755d\u7522\u5206\u5225\u662f\u591a\u5c11\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u7e3d\u7522\u91cf\u50c5 1.8 \u842c\u516c\u5678\uff0c\u755d\u7522\u50c5 37.6 \u516c\u65a4\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u65b0\u7586\u7a2e\u690d\u68c9\u82b1\u6253\u7834\u4e86\u904e\u53bb\u5916\u570b\u5c08\u5bb6\u8a2d\u5b9a\u7684\u54ea\u9805\u5730\u7406\u9650\u5236\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u6253\u7834\u4e86\u300c\u5317\u7def 44 \u5ea6\u4ee5\u5317\u70ba\u690d\u68c9\u7981\u5340\u300d\u7684\u9650\u5236\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u65b0\u7586\u514b\u670d\u6c23\u5019\u71b1\u91cf\u4e0d\u8db3\u8207\u4e7e\u65f1\u7f3a\u6c34\u7684\u4e3b\u8981\u6280\u8853\u7d44\u5408\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u57f9\u80b2\u65e9\u719f\u54c1\u7a2e\u3001\u92ea\u8a2d\u5730\u819c\u4fdd\u6eab\u4fdd\u5892\uff0c\u4ee5\u53ca\u63a1\u7528\u6ef4\u704c\u6280\u8853\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u64ad\u7a2e\u524d\u8019\u5730\u54c1\u8cea\u7684\u597d\u58de\u6703\u76f4\u63a5\u5f71\u97ff\u5f8c\u7e8c\u54ea\u4e9b\u751f\u9577\u74b0\u7bc0\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u76f4\u63a5\u5f71\u97ff\u64ad\u7a2e\u54c1\u8cea\u8207\u68c9\u82b1\u51fa\u82d7\u7387\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u5317\u6597\u5c0e\u822a\u806f\u5408\u6574\u5730\u6a5f\u70ba\u4f55\u63a1\u53d6\u8207\u5730\u584a\u908a\u7dda\u5448 45 \u5ea6\u89d2\u4ea4\u53c9\u524d\u9032\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u80fd\u4f7f\u788e\u571f\u66f4\u5747\u52fb\u3001\u4e0d\u7559\u6b7b\u89d2\uff0c\u4e14\u4f5c\u696d\u8aa4\u5dee\u53ef\u63a7\u5236\u5728\u516c\u5206\u7d1a\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u73fe\u4ee3\u5316\u64ad\u7a2e\u6a5f\u5728\u904b\u884c\u6642\u53ef\u540c\u6b65\u5b8c\u6210\u54ea\u4e9b\u4f5c\u696d\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u92ea\u8a2d\u6ef4\u704c\u5e36\u3001\u8986\u84cb\u5730\u819c\u3001\u6392\u79cd\u5668\u6233\u819c\u690d\u5165\u7a2e\u5b50\uff0c\u4e26\u5283\u5b9a\u682a\u8ddd\u8207\u884c\u8ddd\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u68c9\u82b1\u64ad\u7a2e\u6642\u5730\u819c\u7684\u4e3b\u8981\u529f\u80fd\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u4fdd\u6eab\u8207\u4fdd\u5892\uff08\u7dad\u6301\u571f\u58e4\u6c34\u5206\uff09\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u6a5f\u68b0\u64ad\u7a2e\u6642\uff0c\u6ef4\u704c\u5e36\u92ea\u8a2d\u7684\u95dc\u9375\u6280\u8853\u898f\u7bc4\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u6ef4\u704c\u53e3\u5fc5\u9808\u6b63\u9762\u671d\u4e0a\u4e14\u64fa\u653e\u7aef\u6b63\uff0c\u907f\u514d\u6c34\u5206\u6ef2\u6f0f\u8207\u7a2e\u5b50\u7121\u6cd5\u9806\u5229\u5165\u571f\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u65b0\u7586\u6625\u5b63\u64ad\u7a2e\u7684\u9ec3\u91d1\u7a97\u53e3\u671f\u5927\u7d04\u6709\u591a\u9577\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u50c5\u6709\u7d04 15 \u5929\u5de6\u53f3\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u64ad\u7a2e\u671f\u9047\u5230\u5927\u98a8\u9810\u5831\u6642\uff0c\u70ba\u4f55\u5fc5\u9808\u9023\u591c\u6436\u5de5\u901a\u6c34\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u82e5\u5730\u819c\u672a\u53ca\u6642\u58d3\u5be6\u6216\u6ef4\u6c34\u52a0\u91cd\uff0c\u5f37\u98a8\u6703\u5c07\u8584\u819c\u5439\u8d70\u5c0e\u81f4\u524d\u529f\u76e1\u68c4\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "100 \u755d\u68c9\u7530\u92ea\u8a2d\u6ef4\u704c\u7ba1\u7db2\u6642\uff0c\u9700\u8981\u624b\u52d5\u9023\u63a5\u591a\u5c11\u500b\u4e09\u901a\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u9700\u8981\u63d2\u5165 1000 \u591a\u500b\u4e09\u901a\u9023\u63a5\u6ef4\u704c\u5e36\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u64ad\u7a2e\u5f8c\u7d93\u6b77\u5012\u6625\u5bd2\u5c0d\u68c9\u7530\u7522\u751f\u4e86\u4ec0\u9ebc\u8ca0\u9762\u5f71\u97ff\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u62d6\u6162\u68c9\u7a2e\u767c\u82bd\u901f\u5ea6\uff0c\u81f4\u4f7f\u96dc\u8349\u6436\u5148\u5927\u91cf\u6ecb\u751f\u751f\u9577\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u5728\u5927\u898f\u6a21\u5674\u7051\u9664\u8349\u5291\u524d\uff0c\u5718\u968a\u70ba\u4f55\u5148\u9032\u884c\u5169\u884c\u5c0f\u9762\u7a4d\u5be6\u9a57\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u9a57\u8b49\u9664\u8349\u5291\u85e5\u6548\u8207\u5c0d\u7576\u5b63\u68c9\u7a2e\u7684\u5b89\u5168\u6027\uff08\u985e\u4f3c\u6253\u91dd\u524d\u7684\u76ae\u8a66\uff09\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u6a5f\u68b0\u81c2\u690d\u4fdd\u6a5f\u7684\u4f5c\u696d\u898f\u683c\u8207\u6548\u7387\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u6a5f\u68b0\u81c2\u81c2\u5c55\u8d85\u904e 10 \u516c\u5c3a\uff0c\u80fd\u5728 3 \u5c0f\u6642\u5167\u5b8c\u6210\u767e\u755d\u68c9\u82b1\u690d\u4fdd\u4f5c\u696d\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u6df1\u5733\u89ba\u609f\u79d1\u6280\u7121\u4eba\u690d\u4fdd\u6a5f\u5668\u4eba\u7684\u4f5c\u696d\u898f\u683c\u8207\u6548\u7387\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u96d9\u81c2\u5bec\u7d04 22 \u516c\u5c3a\uff0c\u81ea\u52d5\u5f80\u8fd4\u50c5\u9700 3 \u500b\u4f86\u56de\u5373\u53ef\u5b8c\u6210\u4f5c\u696d\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u7576\u68c9\u682a\u9577\u9ad8\u7e41\u8302\u5c0e\u81f4\u5730\u9762\u8eca\u8f1b\u7121\u6cd5\u4e0b\u5730\u6642\uff0c\u63a1\u7528\u4f55\u7a2e\u6a5f\u5177\u9032\u884c\u690d\u4fdd\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u4f7f\u7528\u690d\u4fdd\u7121\u4eba\u6a5f\u4f5c\u696d\uff0c1 \u5c0f\u6642\u5373\u53ef\u5b8c\u6210\u767e\u755d\u68c9\u7530\u5674\u7051\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u68c9\u82b1\u7a2e\u690d\u4e2d\u300c\u6253\u9802\u300d\u7684\u4e3b\u8981\u751f\u7406\u76ee\u7684\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u6291\u5236\u9802\u7aef\u751f\u9577\u9ede\u904e\u5ea6\u9577\u9ad8\uff0c\u4f7f\u990a\u5206\u8f49\u800c\u96c6\u4e2d\u8f38\u9001\u7d66\u68c9\u9234\u767c\u80b2\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u5224\u65b7\u4eba\u5de5\u68c9\u82b1\u6253\u9802\u4f4d\u7f6e\u7684\u8fb2\u85dd\u53e3\u8a23\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u53e3\u8a23\u70ba\u300c\u4e00\u8449\u4e00\u5fc3\u300d\uff08\u5728\u4e00\u7247\u8449\u5b50\u8207\u4e00\u500b\u65b0\u82bd\u7684\u7bc0\u4f4d\u8655\u5207\u9664\uff09\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u65b0\u7586\u5927\u5b78\u5468\u5efa\u5e73\u6559\u6388\u5718\u968a\u7814\u767c\u7684\u68c9\u82b1\u6253\u9802\u6a5f\u5668\u4eba\u63a1\u7528\u4f55\u7a2e\u5275\u65b0\u6280\u8853\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u63a1\u7528\u96f7\u5c04\u9396\u5b9a\u4e26\u707c\u71d2\u9802\u82bd\uff0c\u6548\u7387\u6bd4\u4eba\u5de5\u63d0\u9ad8 10 \u500d\u4ee5\u4e0a\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u68c9\u82b1\u5410\u7d6e\u6642\u6240\u770b\u5230\u7684\u767d\u8272\u68c9\u7d6e\uff0c\u5176\u690d\u7269\u5b78\u672c\u8cea\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u662f\u68c9\u7c7d\u8868\u9762\u751f\u9577\u7684\u7e96\u7dad\uff0c\u800c\u975e\u82b1\u6735\u672c\u8eab\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u68c9\u82b1\u63a1\u6536\u524d\u5674\u7051\u812b\u8449\u5291\u7684\u6838\u5fc3\u4f5c\u7528\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u4fc3\u4f7f\u7da0\u8449\u812b\u843d\u4ee5\u589e\u52a0\u967d\u5149\u7167\u5c04\u4fc3\u9032\u5410\u7d6e\uff0c\u4e26\u6e1b\u5c11\u63a1\u6536\u6642\u96dc\u8cea\u788e\u5c51\u6df7\u5165\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u5674\u7051\u812b\u8449\u5291\u7d04 10 \u5929\u5f8c\uff0c\u68c9\u9234\u7684\u5410\u7d6e\u7387\u53ef\u9054\u5230\u591a\u5c11\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u5410\u7d6e\u7387\u53ef\u9054\u5230 95% \u4ee5\u4e0a\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u590f\u5b63\u9020\u6210\u65b0\u7586\u6301\u7e8c\u9ad8\u6eab\u3001\u5c0e\u81f4\u90e8\u5206\u68c9\u82b1\u6388\u7c89\u5931\u6557\u6e1b\u7522\u7684\u6c23\u5019\u56e0\u7d20\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u53d7\u8056\u5b30\u73fe\u8c61\u5f71\u97ff\u5e36\u4f86\u7684\u6301\u7e8c\u7570\u5e38\u9ad8\u6eab\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u570b\u7522\u63a1\u68c9\u6a5f\u4e00\u6b21\u4f5c\u696d\u53ef\u540c\u6642\u63a1\u6458\u5e7e\u884c\u68c9\u82b1\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u4e00\u6b21\u53ef\u540c\u6642\u63a1\u6458 6 \u884c\u68c9\u82b1\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u570b\u7522\u63a1\u68c9\u6a5f\u4e2d\u8ca0\u8cac\u7cbe\u6e96\u6276\u6b63\u68c9\u682a\u8207\u9264\u53d6\u68c9\u82b1\u7684\u90e8\u4ef6\u5206\u5225\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u7531\u5206\u79be\u5668\u6276\u6b63\u68c9\u682a\uff0c\u518d\u7531\u6458\u9320\u9264\u4f4f\u68c9\u82b1\u6458\u4e0b\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u570b\u7522\u63a1\u68c9\u6a5f\u6253\u5305\u6253\u5305\u6210\u578b\u7684\u6700\u9ad8\u6548\u7387\u70ba\u4f55\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u6700\u5feb 15 \u5206\u9418\u5373\u53ef\u5410\u51fa\u4e00\u500b\u68c9\u6372\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u4e00\u53f0\u570b\u7522\u63a1\u68c9\u6a5f\u55ae\u65e5\u6700\u5927\u63a1\u6536\u9762\u7a4d\u8207\u4eba\u529b\u6548\u76ca\u76f8\u7576\u65bc\u591a\u5c11\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u4e00\u5929\u53ef\u63a1\u6536 500 \u755d\uff0c\u76f8\u7576\u65bc\u4e0a\u5343\u540d\u63a1\u68c9\u5de5\u4e00\u5929\u7684\u63a1\u6536\u91cf\u3002"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u68c9\u6372\u6253\u5305\u5b8c\u6210\u5f8c\uff0c\u5728\u904b\u9001\u8207\u5b58\u653e\u671f\u9593\u5fc5\u9808\u6642\u523b\u6ce8\u610f\u54ea\u5169\u5927\u5b89\u5168\u4e8b\u9805\uff1f"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "\u5fc5\u9808\u6642\u523b\u6ce8\u610f\u9632\u6c34\u8207\u9632\u706b\u3002"
+          }
+        ]
+      }
+    }
+  ]
+}
