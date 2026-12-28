@@ -150,9 +150,10 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 使用 pptx skill，把 output/cotton.pptx 重做成文字和圖表都可以編輯的 PowerPoint，插圖和版面維持原樣。
 把圖上原本的文字清乾淨，不要留下殘影，也不要裁切插圖。
 另存新檔，完成後把每頁轉成圖片，和原檔並排對照，有問題就修正。
+缺少 Python 套件時用 uv run --with 臨時安裝，不要改動專案的 pyproject.toml 和 uv.lock；需要安裝其他軟體時先問我。
 ```
 
-AI agent 大致會這樣做，需要的工具會自己準備：
+AI agent 大致會這樣做：
 
 | 步驟              | 可用的工具                | 做什麼                                       |
 | ----------------- | ------------------------- | -------------------------------------------- |
@@ -160,6 +161,8 @@ AI agent 大致會這樣做，需要的工具會自己準備：
 | 2. 清掉圖上的字   | OpenCV                    | 連文字邊緣一起清掉，再用周圍的底色補平       |
 | 3. 放上可編輯文字 | python-pptx、Pillow       | 照原本的位置、大小和顏色放回文字             |
 | 4. 檢查畫面       | PowerPoint 或 LibreOffice | 轉成圖片，和原檔對照                         |
+
+安裝 skill 不會順便裝好這些工具。Python 套件可以由 AI agent 用 `uv` 補上；第 4 步需要電腦已裝 PowerPoint 或 [LibreOffice](https://zh-tw.libreoffice.org/)（免費）。
 
 想要更多效果，再補一句：
 
