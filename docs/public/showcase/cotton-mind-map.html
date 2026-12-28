@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天山棉花 203 天</title>
+<style>:root{color-scheme:light;--ink:#21322a;--muted:#526355;--paper:#f7f5ea;--surface:#fffdf7;--line:#d7daca;--green:#315843;--light:#e8efdf;--ochre:#eccc91;--bad:#922f27}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"Microsoft JhengHei",sans-serif}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.52}a{color:var(--green)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #92550d;outline-offset:4px}header{border-bottom:1px solid var(--line);background:var(--surface)}nav,main{max-width:1120px;margin:auto;padding-inline:clamp(16px,5vw,52px)}nav{display:flex;gap:8px;padding-block:12px;flex-wrap:wrap}nav a{padding:5px 13px;text-decoration:none;border-radius:8px}nav [aria-current]{background:var(--light);font-weight:750}main{padding-block:clamp(25px,6vw,60px) 55px}h1{font:750 clamp(2rem,5.6vw,3.8rem)/1.19 Georgia,"Noto Serif CJK TC","PMingLiU",serif;letter-spacing:.015em;margin:0 0 10px}h2,p{margin:0 0 14px}.intro{color:var(--muted);margin-bottom:25px}.panel{border:1px solid var(--line);border-radius:20px;background:var(--surface);box-shadow:0 9px 24px #2636290c}.work{max-width:730px}.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px}.action{padding:8px 16px;border:1px solid var(--green);border-radius:9px;background:var(--surface);color:var(--green);font-weight:700}.primary{background:var(--green);color:white}.count{margin:0;color:var(--muted);font-variant-numeric:tabular-nums}.measure{height:8px;width:100%;appearance:none;border:0;display:block;background:var(--line);border-radius:8px;overflow:hidden;margin:10px 0 18px}.measure::-webkit-progress-bar{background:var(--line)}.measure::-webkit-progress-value{background:var(--green)}.measure::-moz-progress-bar{background:var(--green)}
+.flash{width:100%;min-height:275px;text-align:left;font-size:clamp(1.15rem,3vw,1.62rem);display:grid;align-content:center;gap:15px;padding:clamp(23px,6vw,45px);color:var(--ink);white-space:pre-wrap}.flash[data-back=true]{background:var(--light)}.face{font-size:.94rem;font-weight:760;color:var(--green)}.answer-note{font-size:.94rem;color:var(--muted);margin:0}.quiz-card{padding:clamp(17px,4vw,32px)}fieldset{min-width:0;padding:0;border:0;margin:0}legend{font-size:1.18rem;font-weight:740;margin-bottom:14px}label.choice{display:flex;align-items:flex-start;gap:.7rem;border:1px solid var(--line);padding:.75rem .85rem;margin-bottom:9px;border-radius:10px;cursor:pointer}label.choice:has(input:checked){border-color:var(--green);background:var(--light)}label.choice.correct{border-color:var(--green)}label.choice.incorrect{border-color:var(--bad)}input[type=radio]{accent-color:var(--green);margin-top:.43rem;flex:none}details{margin-block:12px}summary{cursor:pointer;font-weight:650}.feedback{margin:18px 0 0;border-left:4px solid var(--green);background:var(--light);padding:14px 16px;border-radius:0 10px 10px 0}.feedback[data-incorrect=true]{border-color:var(--bad);background:#f9eae2}.feedback p:last-child{margin:0}.result{font-size:1.25rem;font-weight:740;margin:16px 0 0}.map-head{display:grid;justify-items:center}.root{background:var(--green);color:white;display:inline-block;padding:11px 22px;border-radius:12px;font-weight:750;margin:0}.map-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:15px;border-top:2px solid var(--line);margin-top:16px;padding-top:13px}.branch{padding:13px 17px;margin:0;border-top:4px solid var(--ochre)}.branch>summary{font-size:1.06rem}.branch details{padding-left:12px;border-left:2px solid var(--line)}.branch ul{list-style:none;margin:10px 0;padding-left:13px}.branch li{margin:5px 0}.branch li.leaf{border-left:1px solid var(--line);padding-left:9px}.branch ul ul{margin-top:5px}@media(max-width:480px){.flash{min-height:235px}.quiz-card{padding:15px}.map-grid{gap:11px}}@media print{header,.controls{display:none}main{padding:0}}</style>
+</head>
+<body>
+<header><nav aria-label="學習素材"><a href="cotton-mind-map.html" aria-current="page">心智圖</a>
+<a href="cotton-flashcards.html">學習卡</a>
+<a href="cotton-quiz.html">測驗</a></nav></header>
+<main><h1>天山棉花 203 天</h1><p class="intro">點選主枝或子題，查看下層內容。</p>
+<div class="map-head"><p class="root" id="map-root"></p></div>
+<div class="controls"><button class="action" id="expand">全部展開</button><button class="action" id="collapse">全部收合</button></div>
+<div class="map-grid" id="map" aria-label="心智圖分支"></div>
+</main>
+<script id="source-data" type="application/json">{
+  "name": "天山棉花 203 天",
+  "children": [
+    {
+      "name": "農法回應環境",
+      "children": [
+        {
+          "name": "突破緯度與氣候",
+          "children": [
+            {
+              "name": "北緯44度以北禁區"
+            },
+            {
+              "name": "培育早熟品種"
+            }
+          ]
+        },
+        {
+          "name": "因應春播窗口期",
+          "children": [
+            {
+              "name": "十五天內集中作業"
+            },
+            {
+              "name": "防範大風與倒春寒"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "整地播種與滴灌",
+      "children": [
+        {
+          "name": "北斗導航聯合整地",
+          "children": [
+            {
+              "name": "45度交叉碎土平整"
+            },
+            {
+              "name": "釐米級定位誤差"
+            }
+          ]
+        },
+        {
+          "name": "機械化精準播種",
+          "children": [
+            {
+              "name": "鋪設滴灌帶與地膜"
+            },
+            {
+              "name": "鴨嘴狀排種器植入"
+            }
+          ]
+        },
+        {
+          "name": "管網鋪設與首次滴灌",
+          "children": [
+            {
+              "name": "連接一千多個三通"
+            },
+            {
+              "name": "大風前通水抗旱"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "田間管理與結鈴",
+      "children": [
+        {
+          "name": "雜草防除實驗",
+          "children": [
+            {
+              "name": "小面積除草劑測試"
+            },
+            {
+              "name": "無人植保機械作業"
+            }
+          ]
+        },
+        {
+          "name": "棉花打頂做減法",
+          "children": [
+            {
+              "name": "抑制生長點防過長"
+            },
+            {
+              "name": "養分輸送到棉鈴"
+            }
+          ]
+        },
+        {
+          "name": "脫葉劑催熟",
+          "children": [
+            {
+              "name": "葉片脫落防遮光"
+            },
+            {
+              "name": "吐絮率超過九成五"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "棉鈴吐絮機採",
+      "children": [
+        {
+          "name": "國產採棉機運作",
+          "children": [
+            {
+              "name": "分禾器扶正與摘錠"
+            },
+            {
+              "name": "風力輸送壓實成卷"
+            }
+          ]
+        },
+        {
+          "name": "採收效率與品質",
+          "children": [
+            {
+              "name": "採收期長達 203 天"
+            },
+            {
+              "name": "採收品質接近手採"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "單田收成評估",
+      "children": [
+        {
+          "name": "個案數據對比",
+          "children": [
+            {
+              "name": "種植面積約 100 畝"
+            },
+            {
+              "name": "原定目標 500 公斤"
+            },
+            {
+              "name": "現場估算 420 公斤"
+            },
+            {
+              "name": "片尾過磅實收 430 公斤"
+            }
+          ]
+        },
+        {
+          "name": "收成結果分析",
+          "children": [
+            {
+              "name": "未達目標差距 70 公斤"
+            },
+            {
+              "name": "通過優質棉評級"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}</script>
+<script>
+const data = JSON.parse(document.getElementById('source-data').textContent);
+function make(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+document.querySelector('#map-root').textContent = data.name;
+const map = document.querySelector('#map');
+function makeBranch(item, top = false) {
+  const group = make('details', undefined, top ? 'panel branch' : undefined);
+  group.open = top;
+  group.append(make('summary', item.name));
+  const list = make('ul');
+  for (const child of item.children || []) {
+    if (child.children?.length) {
+      const row = make('li');
+      row.append(makeBranch(child));
+      list.append(row);
+    } else {
+      list.append(make('li', child.name, 'leaf'));
+    }
+  }
+  group.append(list);
+  return group;
+}
+for (const branch of data.children || []) map.append(makeBranch(branch, true));
+for (const [id, open] of [['expand', true], ['collapse', false]]) {
+  document.getElementById(id).addEventListener('click', () => {
+    for (const branch of map.querySelectorAll('details')) branch.open = open;
+  });
+}
+</script>
+</body>
+</html>
