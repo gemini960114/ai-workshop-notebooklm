@@ -25,7 +25,7 @@
 下載的專案已附上 `CLAUDE.md` 和 `AGENTS.md`，AI agent 會自動讀取，不用再貼。從空資料夾開始的人，每次開新對話先貼這段，或存成專案裡的 `CLAUDE.md` 或 `AGENTS.md`：
 
 ```text
-這個專案用 uv run notebooklm 操作 NotebookLM，產出用繁體中文、台灣用語。
+這個專案用 uv run notebooklm 操作 Gemini Notebook（NotebookLM，兩個名稱指同一個服務），產出用繁體中文、台灣用語。
 會用到額度的動作先問我；不要刪除或覆蓋任何東西，也不要讀取登入憑證。
 素材存到 output/。有 rules.txt 就先讀並遵守。
 素材一律由 NotebookLM 生成，不要自己製作；做不出來就告訴我。修改已下載的檔案除外。

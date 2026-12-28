@@ -1,4 +1,4 @@
-這個專案用 `uv run notebooklm` 操作 NotebookLM，產出用繁體中文、台灣用語。
+這個專案用 `uv run notebooklm` 操作 Gemini Notebook（NotebookLM，兩個名稱指同一個服務），產出用繁體中文、台灣用語。
 
 - 會用到額度的動作先問我。
 - 不要刪除或覆蓋任何東西，也不要讀取登入憑證。
