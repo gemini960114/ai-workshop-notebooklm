@@ -32,7 +32,7 @@ uv run notebooklm auth check --test
 uv run notebooklm skill install --scope project
 ```
 
-最後把來源檔案放進 `project`。本範例使用 `source.txt`（作者用 AI 整理的種棉影片心得），再從 `project` 啟動 AI agent。
+最後把來源檔案放進 `project`。本範例使用 `source.txt`（種棉影片逐字稿的重點摘要，由作者以 AI 整理），再從 `project` 啟動 AI agent。
 
 ## 2. 第一句話：交代規則
 

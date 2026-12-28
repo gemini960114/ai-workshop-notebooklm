@@ -1,6 +1,6 @@
 # 課程總覽
 
-這堂課用一份作者以 AI 整理的種棉影片心得當範例，練習用中文請 AI agent 操作 NotebookLM，做出一整套素材。你不需要背指令。
+這堂課用一份種棉影片逐字稿的重點摘要當範例，練習用中文請 AI agent 操作 NotebookLM，做出一整套素材。你不需要背指令。
 
 ```text
 你（自然語言）→ AI agent → notebooklm 指令 → NotebookLM → 素材下載到專案資料夾
