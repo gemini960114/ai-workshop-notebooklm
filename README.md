@@ -58,7 +58,7 @@ uv run notebooklm auth check --test
 安裝完成後貼上：
 
 ```text
-用 DEEPMIND.summary.original.txt 建立一本 NotebookLM 筆記本「天山棉花 203 天」，
+用 source.txt 建立一本 NotebookLM 筆記本「天山棉花 203 天」，
 先檢查來源有沒有錯，再做一份給一般大眾看的重點報告。
 ```
 
@@ -70,6 +70,6 @@ uv run notebooklm auth check --test
 | ----------------------------------------------------------------------------------------- | ------------------------------ |
 | [NotebookLM_安裝與登入指南.md](NotebookLM_安裝與登入指南.md) | 完整安裝說明、換帳號與日常維護 |
 | [NotebookLM_自然語言製作素材範例_天山棉花.md](NotebookLM_自然語言製作素材範例_天山棉花.md) | 每種素材的提示詞範例 |
-| `DEEPMIND.summary.original.txt` | 來源資料（種棉影片的 AI 摘要） |
+| `source.txt` | 來源資料（種棉影片的 AI 摘要） |
 | `CLAUDE.md`、`AGENTS.md` | AI agent 自動讀取的規則（兩份內容相同） |
 | `output/` | 做好的素材（製作後才會出現） |

@@ -32,7 +32,7 @@ uv run notebooklm auth check --test
 uv run notebooklm skill install --scope project
 ```
 
-最後把來源檔案放進 `project`。本範例使用 `DEEPMIND.summary.original.txt`（種棉影片的 AI 摘要），再從 `project` 啟動 AI agent。
+最後把來源檔案放進 `project`。本範例使用 `source.txt`（種棉影片的 AI 摘要），再從 `project` 啟動 AI agent。
 
 ## 2. 第一句話：交代規則
 
@@ -65,7 +65,7 @@ uv run notebooklm skill install --scope project
 ### 4.1 建立筆記本並上傳來源
 
 ```text
-用 DEEPMIND.summary.original.txt 建立一本 NotebookLM 筆記本「天山棉花 203 天」。
+用 source.txt 建立一本 NotebookLM 筆記本「天山棉花 203 天」。
 ```
 
 ### 4.2 先檢查來源
@@ -220,7 +220,7 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 
 | 要改的地方             | 本範例                                                    |
 | ---------------------- | --------------------------------------------------------- |
-| 來源檔名（4.1、第 5 節） | `DEEPMIND.summary.original.txt`                         |
+| 來源檔案（4.1、第 5 節） | `source.txt`，把自己的資料取成同樣檔名，提示文字就不用改 |
 | 筆記本名稱（4.1）      | 「天山棉花 203 天」，`CLAUDE.md` 或 `AGENTS.md` 有寫也要改 |
 | 簡報角色（4.5）        | 沙沙，可換成自己設計的角色                                |
 | 交付前檢查（第 8 節）  | 換成自己來源裡的日期和數字                                |
@@ -232,7 +232,7 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 熟悉流程後，一段話就能完成必做的三項：
 
 ```text
-用 DEEPMIND.summary.original.txt 在 NotebookLM 做一套給一般大眾的素材：重點報告、簡報、語音摘要。
+用 source.txt 在 NotebookLM 做一套給一般大眾的素材：重點報告、簡報、語音摘要。
 先檢查來源有沒有錯，列出計畫讓我確認，再開始做。
 ```
 
@@ -254,7 +254,7 @@ AI agent 大致會執行以下指令。`NB_ID` 是筆記本 ID，`TASK_ID` 是�
 
 ```bash
 uv run notebooklm create "天山棉花 203 天" --json
-uv run notebooklm source add DEEPMIND.summary.original.txt --type file -n NB_ID --json
+uv run notebooklm source add source.txt --type file -n NB_ID --json
 uv run notebooklm source wait SOURCE_ID -n NB_ID
 uv run notebooklm ask "列出重要日期、數字與單位" -n NB_ID
 
