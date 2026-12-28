@@ -46,17 +46,24 @@ uv run notebooklm skill install --scope project
 
 ## 3. 適合這份資料的素材
 
-這份資料的特色是**有時間順序、有衝突、有明確數字**，建議依序製作：
+這份資料的特色是**有時間順序、有衝突、有明確數字**，建議依序製作。素材名稱和 NotebookLM 網頁的「工作室」相同：
 
-| 順序 | 素材     | 為什麼適合                             | 建議       |
-| ---- | -------- | -------------------------------------- | ---------- |
-| 1    | 重點報告 | 先確認內容正確，後面的素材才不會一起錯 | 必做       |
-| 2    | 簡報     | 203 天的流程適合逐頁說明               | 必做       |
-| 3    | 語音摘要 | 深夜搶工、減產等情節適合用聽的         | 必做       |
-| 4    | 資訊圖表 | 500、430、37.6 公斤的對比一眼就懂      | 推薦       |
-| 5    | 心智圖   | 整理種棉流程與技術名詞                 | 選做       |
-| 6    | 測驗     | 教學時確認學生是否理解                 | 教學時再做 |
-| 7    | 影片     | 適合對外分享，但等候較久               | 最後再做   |
+| 順序 | 素材     | 為什麼適合                             | 建議       | 怎麼做   |
+| ---- | -------- | -------------------------------------- | ---------- | -------- |
+| 1    | 報告     | 先確認內容正確，後面的素材才不會一起錯 | 必做       | AI agent |
+| 2    | 簡報     | 203 天的流程適合逐頁說明               | 必做       | AI agent |
+| 3    | 語音摘要 | 深夜搶工、減產等情節適合用聽的         | 必做       | AI agent（沉浸式要用網頁） |
+| 4    | 資訊圖表 | 500、430、37.6 公斤的對比一眼就懂      | 推薦       | AI agent |
+| 5    | 心智圖   | 整理種棉流程與技術名詞                 | 選做       | AI agent |
+| 6    | 學習卡   | 先記住重要名詞和數字                   | 教學時再做 | AI agent |
+| 7    | 測驗     | 教學時確認學生是否理解                 | 教學時再做 | AI agent |
+| 8    | 影片摘要 | 適合對外分享，但等候較久               | 最後再做   | AI agent |
+| 9    | 漫畫     | 有故事、有衝突，適合發揮創意           | 選做       | 網頁     |
+| 10   | 網站     | 把成果整理成一頁，方便分享             | 選做       | 網頁     |
+
+- **AI agent**：把提示文字貼給 AI agent，由它製作並下載。
+- **網頁**：notebooklm-py 0.8.7 還沒有這項指令，要自己在 NotebookLM 網頁的「工作室」操作。
+- 漫畫是新功能，不一定每個帳號都有。看不到按鈕時請先跳過。
 
 ## 4. 逐步對話範例
 
@@ -87,7 +94,7 @@ AI 應該會找出以下問題。如果有漏掉的，直接告訴它補上：
 把剛才發現的問題整理成 rules.txt，之後做每個素材都要遵守。
 ```
 
-### 4.4 重點報告
+### 4.4 報告
 
 ```text
 做一份給一般大眾看的重點報告。
@@ -202,19 +209,47 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 做一張直式資訊圖表，讓人一眼看懂整個過程和最後的成果。
 ```
 
-### 4.9 心智圖與測驗
+### 4.9 心智圖、學習卡與測驗
 
 ```text
-做一份心智圖，再出一份附答案的測驗。
+做一份心智圖，整理來源的重點和彼此的關係。
 ```
 
-### 4.10 影片
+```text
+做一組學習卡，挑出最重要的名詞和數字，用簡單的話解釋。
+```
+
+```text
+出一份附答案的測驗，確認大家有沒有看懂。
+```
+
+### 4.10 影片摘要
 
 ```text
 做一支水彩風格的說明影片，完成後通知我。
 ```
 
-### 4.11 換成自己的主題
+### 4.11 漫畫（網頁操作）
+
+在「工作室」選「漫畫」，貼上：
+
+```text
+用繁體中文把來源中最精彩的一段畫成漫畫，讓完全不懂這個主題的人也看得懂。
+```
+
+漫畫的對白和畫面是 AI 改編的，做完請對照來源檢查。角色請用原創造型。
+
+### 4.12 網站（網頁操作）
+
+在「工作室」選「網站」，貼上：
+
+```text
+用繁體中文做一個介紹網站，讓第一次接觸這個主題的人快速看懂重點。
+```
+
+分享網站前，先檢查文字和數字，並確認來源的使用授權。
+
+### 4.13 換成自己的主題
 
 4.2 之後的提示文字大多可以直接沿用，只要改這幾處：
 
@@ -262,6 +297,7 @@ uv run notebooklm generate report --prompt-file prompts/report.txt --format cust
 uv run notebooklm generate slide-deck --prompt-file prompts/slides.txt --language zh_Hant -n NB_ID --json
 uv run notebooklm generate audio --prompt-file prompts/audio.txt --format deep-dive --language zh_Hant -n NB_ID --json
 uv run notebooklm generate infographic --prompt-file prompts/infographic.txt --orientation portrait --language zh_Hant -n NB_ID --json
+uv run notebooklm generate flashcards "挑出最重要的名詞和數字" --language zh_Hant -n NB_ID --json
 uv run notebooklm generate video --prompt-file prompts/video.txt --style watercolor --language zh_Hant -n NB_ID --json
 
 uv run notebooklm artifact wait TASK_ID -n NB_ID --timeout 1800
