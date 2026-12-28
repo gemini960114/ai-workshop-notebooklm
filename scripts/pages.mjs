@@ -11,4 +11,5 @@ export const GUIDE_PAGES = [
   { page: 'web-settings', title: '網頁設定對照表', sections: ['4.13'] },
   { page: 'your-topic', title: '換成自己的主題', sections: ['4.14', '5', '6'] },
   { page: 'reference', title: '背後的指令與交付檢查', sections: ['7', '8'] },
+  { page: 'showcase', title: '把成品整理成一個網頁', sections: ['9'] },
 ]

@@ -11,7 +11,7 @@ const start = [
   { text: '快速安裝', link: '/guide/setup' },
   ...links(['prepare']),
 ]
-const make = links(['materials', 'source', 'report-slides', 'audio', 'charts-quiz', 'video-comic-web'])
+const make = links(['materials', 'source', 'report-slides', 'audio', 'charts-quiz', 'video-comic-web', 'showcase'])
 const more = links(['web-settings', 'your-topic'])
 const appendix = [
   { text: '提示詞速查表', link: '/guide/prompts' },

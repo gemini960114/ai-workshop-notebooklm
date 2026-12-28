@@ -18,7 +18,8 @@
 | 6 | 做語音摘要 | [語音摘要](./guide/audio) |
 | 7 | 做其他素材 | [圖表、心智圖、學習卡與測驗](./guide/charts-quiz)、[影片、漫畫與網站](./guide/video-comic-web) |
 | 8 | 下載成品，對照來源檢查 | [背後的指令與交付檢查](./guide/reference) |
-| 9 | 換上自己的資料重做一次 | [換成自己的主題](./guide/your-topic) |
+| 9 | 做一個目錄網頁，一次看到所有成品 | [把成品整理成一個網頁](./guide/showcase) |
+| 10 | 換上自己的資料重做一次 | [換成自己的主題](./guide/your-topic) |
 
 ## 需要準備
 
