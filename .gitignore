@@ -24,3 +24,9 @@ client_secret*.json
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# 教學網站（docs/guide 由 scripts/sync-docs.mjs 自動產生）
+node_modules/
+/docs/.vitepress/dist/
+/docs/.vitepress/cache/
+/docs/guide/

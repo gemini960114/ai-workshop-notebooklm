@@ -1,0 +1,34 @@
+# 課程總覽
+
+這堂課用一份種棉影片的摘要當範例，練習用中文請 AI agent 操作 NotebookLM，做出一整套素材。你不需要背指令。
+
+```text
+你（自然語言）→ AI agent → notebooklm 指令 → NotebookLM → 素材下載到專案資料夾
+```
+
+## 學習步驟
+
+| 步驟 | 內容 | 頁面 |
+| --- | --- | --- |
+| 1 | 下載專案並裝好環境 | [快速安裝](./guide/setup) |
+| 2 | 安裝 skill，交代 AI 要遵守的規則 | [開工前準備](./guide/prepare) |
+| 3 | 認識十種素材，決定要做哪些 | [十種素材總覽](./guide/materials) |
+| 4 | 上傳來源，找出錯誤和矛盾 | [建立筆記本與檢查來源](./guide/source) |
+| 5 | 做報告和簡報 | [報告與簡報](./guide/report-slides) |
+| 6 | 做語音摘要 | [語音摘要](./guide/audio) |
+| 7 | 做其他素材 | [圖表、心智圖、學習卡與測驗](./guide/charts-quiz)、[影片、漫畫與網站](./guide/video-comic-web) |
+| 8 | 下載成品，對照來源檢查 | [背後的指令與交付檢查](./guide/reference) |
+| 9 | 換上自己的資料重做一次 | [換成自己的主題](./guide/your-topic) |
+
+## 需要準備
+
+- 一個 Google 帳號，用來登入 NotebookLM
+- 一個 AI agent，例如 Claude Code
+- 製作網站和沉浸式語音需年滿 18 歲，其他素材不受影響
+- 範例資料 [source.txt](https://github.com/gemini960114/ai-workshop-notebooklm/blob/main/source.txt)，下載專案時就會附上
+
+## 三個原則
+
+1. **先檢查來源**：來源有錯，每一份素材都會跟著錯。
+2. **讓 AI 先發揮**：提示詞簡單就好，看過成果再補一兩句自己的想法。
+3. **自己核對一遍**：公開分享前，對照來源檢查數字，並確認使用授權。

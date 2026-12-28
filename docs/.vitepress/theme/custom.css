@@ -1,0 +1,50 @@
+/* 主色：棉田綠 */
+:root {
+  --vp-c-brand-1: #25694b;
+  --vp-c-brand-2: #2f7d5b;
+  --vp-c-brand-3: #2f7d5b;
+  --vp-c-brand-soft: rgba(47, 125, 91, 0.14);
+}
+
+.dark {
+  --vp-c-brand-1: #7fcfa9;
+  --vp-c-brand-2: #5bb58a;
+  --vp-c-brand-3: #2f7d5b;
+  --vp-c-brand-soft: rgba(91, 181, 138, 0.16);
+}
+
+/* 首頁標題：中文只在標點和空白處換行，避免單字落單 */
+.VPHero .heading .name,
+.VPHero .heading .text,
+.VPHero .main .tagline {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.VPHero .heading .text {
+  margin-top: 8px;
+  font-size: 24px;
+  line-height: 34px;
+}
+
+/* 提示詞較長時自動換行，不用左右捲動 */
+.vp-doc div.language-text pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 640px) {
+  .VPHero .heading .text {
+    font-size: 30px;
+    line-height: 42px;
+  }
+}
+
+@media (min-width: 960px) {
+  .VPHero .heading .name,
+  .VPHero .heading .text,
+  .VPHero .main .tagline {
+    max-width: 760px;
+  }
+}

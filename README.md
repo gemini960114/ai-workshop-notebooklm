@@ -2,6 +2,8 @@
 
 用中文告訴 AI agent 想要什麼，由它操作 NotebookLM 製作報告、簡報和語音等素材。
 
+教學網站：<https://gemini960114.github.io/ai-workshop-notebooklm/>
+
 ## 1. 安裝
 
 先下載專案，再從自動或手動安裝選一種。
@@ -49,6 +51,7 @@ uv run notebooklm auth check --test
 ```
 
 - 已經登入過的電腦，可以跳過 `login` 那行。
+- 本專案需要 Python 3.12 以上，電腦上沒有時，uv 通常會自動下載。
 - `uv sync --locked` 會照 `uv.lock` 安裝，每個人拿到的套件版本都相同。
 - Debian/Ubuntu 要在 `login` 之前多執行 `uv run playwright install-deps chromium`。
 - 遇到問題請看[安裝與登入指南](NotebookLM_安裝與登入指南.md)。
@@ -58,7 +61,7 @@ uv run notebooklm auth check --test
 安裝完成後貼上：
 
 ```text
-用 source.txt 建立一本 NotebookLM 筆記本「天山棉花 203 天」，
+用 source.txt 建立一本 NotebookLM 筆記本「天山棉花 203 天」，已經有同名的就沿用，
 先檢查來源有沒有錯，再做一份給一般大眾看的重點報告。
 ```
 
@@ -72,4 +75,5 @@ uv run notebooklm auth check --test
 | [NotebookLM_自然語言製作素材範例_天山棉花.md](NotebookLM_自然語言製作素材範例_天山棉花.md) | 每種素材的提示詞範例 |
 | `source.txt` | 來源資料（種棉影片的 AI 摘要） |
 | `CLAUDE.md`、`AGENTS.md` | AI agent 自動讀取的規則（兩份內容相同） |
+| `docs/`、`scripts/`、`package.json` | 教學網站，一般練習用不到 |
 | `output/` | 做好的素材（製作後才會出現） |
