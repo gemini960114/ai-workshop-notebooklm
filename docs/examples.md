@@ -56,6 +56,14 @@ const pages = (kind, n) => Array.from({ length: n }, (_, i) => f(`preview/${kind
 
 <p class="example-links"><a :href="f('audio-drama.m4a')" download="強風前夕的百畝棉田夜.m4a">下載 M4A（4.6 MB）</a></p>
 
+### 範例 D 進階版：日系動漫風廣播劇
+
+「大風前的百畝棉田」，沉浸式格式，約 8 分鐘。同樣是廣播劇，提示詞多寫了聲線、情緒和音樂風格，可以和上一集比較看看。[怎麼做](./guide/audio#範例-d-進階版沉浸式日系動漫風廣播劇)
+
+<audio controls preload="none" :src="f('audio-drama-2.m4a')"></audio>
+
+<p class="example-links"><a :href="f('audio-drama-2.m4a')" download="大風前的百畝棉田.m4a">下載 M4A（7.9 MB）</a></p>
+
 ## 資訊圖表
 
 一張直式圖，從播種看到收成。[怎麼做](./guide/charts-quiz#48-資訊圖表)
