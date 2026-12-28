@@ -6,7 +6,39 @@
 
 ## 1. 安裝
 
-先下載專案，再從自動或手動安裝選一種。
+先裝好工具、下載專案，再從自動或手動安裝選一種。
+
+### 安裝 Git 和 uv
+
+已經有的可以跳過。裝完要**關掉終端機再重開**。
+
+Windows（PowerShell）：
+
+```powershell
+winget install Git.Git
+winget install astral-sh.uv
+```
+
+macOS（需先安裝 [Homebrew](https://brew.sh)）：
+
+```bash
+brew install git uv
+```
+
+Linux（Debian/Ubuntu）：
+
+```bash
+sudo apt update
+sudo apt install -y git curl
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+確認安裝成功，兩行都要顯示版本號碼：
+
+```bash
+git --version
+uv --version
+```
 
 ### 下載專案
 
@@ -15,7 +47,7 @@ git clone https://github.com/gemini960114/ai-workshop-notebooklm.git
 cd ai-workshop-notebooklm
 ```
 
-沒有 `git` 的話，在 GitHub 頁面按 **Code → Download ZIP**，解壓縮後進入資料夾。
+不想安裝 Git 的話，在 GitHub 頁面按 **Code → Download ZIP**，解壓縮後進入資料夾。
 
 ### 自動安裝（推薦）
 
@@ -33,15 +65,7 @@ cd ai-workshop-notebooklm
 
 ### 手動安裝
 
-先安裝 `uv`（已經有就跳過），裝完重開終端機：
-
-| 系統    | 指令                                                |
-| ------- | --------------------------------------------------- |
-| Windows | `winget install astral-sh.uv`                     |
-| macOS   | `brew install uv`                                 |
-| Linux   | `curl -LsSf https://astral.sh/uv/install.sh \| sh` |
-
-再到這個資料夾執行，三種系統相同：
+在這個資料夾執行，三種系統相同：
 
 ```bash
 uv sync --locked
