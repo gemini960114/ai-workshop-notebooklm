@@ -177,7 +177,7 @@ AI agent 大致會這樣做：
 - 這一步在自己的電腦上處理，不會用到 NotebookLM 額度。
 - 完成後請自己用 PowerPoint 開啟，點幾處文字並播放一次。
 
-成品範例：[下載可編輯版簡報](https://gemini960114.github.io/ai-workshop-notebooklm/examples#簡報)
+成品範例：[下載可編輯版簡報](https://gemini960114.github.io/ai-workshop-notebooklm/showcase/cotton-editable.pptx)
 
 ### 4.7 語音摘要
 
