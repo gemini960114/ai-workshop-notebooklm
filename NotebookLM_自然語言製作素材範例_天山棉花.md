@@ -32,7 +32,7 @@ uv run notebooklm auth check --test
 uv run notebooklm skill install --scope project
 ```
 
-最後把來源檔案放進 `project`。本範例使用 `source.txt`（種棉影片的 AI 摘要），再從 `project` 啟動 AI agent。
+最後把來源檔案放進 `project`。本範例使用 `source.txt`（作者用 AI 整理的種棉影片心得），再從 `project` 啟動 AI agent。
 
 ## 2. 第一句話：交代規則
 
@@ -65,7 +65,10 @@ uv run notebooklm skill install --scope project
 - **網頁**：notebooklm-py 0.8.7 還沒有這項指令，要自己在 NotebookLM 網頁的「工作室」操作。
 - **網頁讀不到 `rules.txt`**：在網頁製作漫畫、網站或沉浸式語音時，把重要的規則補在提示文字後面，例如「產量以每畝 430 公斤為準」。
 - **會用到額度的動作先確認**：包括生成、重做，以及向 NotebookLM 提問。請 AI agent 先問過你再做；自己在網頁操作時，也先看一下剩餘用量。
-- **年齡限制**：網站和沉浸式語音需年滿 18 歲。
+- **年齡限制**（依 2026-12-28 的 Google 說明）：
+  - 需年滿 18 歲：[簡報](https://support.google.com/gemininotebook/answer/16757456?hl=zh-Hant)、[資訊圖表](https://support.google.com/gemininotebook/answer/16758265?hl=zh-Hant)、[網站](https://support.google.com/gemininotebook/answer/18945748?hl=zh-Hant)、沉浸式語音。
+  - 部分功能需年滿 18 歲：[影片摘要](https://support.google.com/gemininotebook/answer/16454555?hl=zh-Hant)的視覺風格、[互動式報告](https://support.google.com/gemininotebook/answer/18323649?hl=zh-Hant)的部分內容。
+  - 學員未滿 18 歲時，「必做」改為文件格式的報告和深入探索語音，再搭配心智圖、學習卡或測驗。
 - 漫畫是新功能，不一定每個帳號都有。看不到按鈕時請先跳過。
 
 ## 4. 逐步對話範例
@@ -235,6 +238,8 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 做一支水彩風格的說明影片，完成後通知我。
 ```
 
+未滿 18 歲不能選視覺風格，請拿掉「水彩風格的」。
+
 ### 4.11 漫畫（網頁操作）
 
 1. 在「工作室」選「漫畫」。
@@ -261,6 +266,7 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 - 也可以在 NotebookLM 的「對話」直接要求製作網站，完成後到「工作室」開啟。
 - 需要時補上 `rules.txt` 的重要規則。分享前先檢查文字和數字，並確認來源的使用授權。
 - **分享連結時要小心**：對方必須能存取**完整的筆記本**，等於連來源資料也一起分享。只想分享網站時，請在「更多」選「下載」，再把檔案傳給對方。
+- 要公開分享連結或管理存取權限，必須使用個人帳戶，而且是筆記本的擁有者或編輯者。
 
 詳細說明請看 [Google 的網站說明](https://support.google.com/gemininotebook/answer/18945748?hl=zh-Hant)。
 
@@ -321,26 +327,55 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 
 ## 7. 背後執行的指令（供對照）
 
-AI agent 大致會執行以下指令。`NB_ID` 是筆記本 ID，`TASK_ID` 是產生素材時回傳的 ID：
+AI agent 大致會執行以下指令。請依步驟判斷，不要整段複製執行。
+
+**步驟 1：取得筆記本 ID（`NB_ID`）**
 
 ```bash
-# 先找同名筆記本，已經有就沿用它的 ID，不要再執行 create
 uv run notebooklm list --json
-uv run notebooklm create "天山棉花 203 天" --json
+```
 
-# 先看來源清單，已經上傳過就跳過 source add
+清單裡已有「天山棉花 203 天」，就用它的 ID。沒有才執行下面這行，並記下回傳的 ID：
+
+```bash
+uv run notebooklm create "天山棉花 203 天" --json
+```
+
+**步驟 2：取得來源 ID（`SOURCE_ID`）**
+
+```bash
 uv run notebooklm source list -n NB_ID --json
+```
+
+清單裡已有 `source.txt`，就用它的 ID。沒有才執行下面這行，並記下回傳的 ID：
+
+```bash
 uv run notebooklm source add source.txt --type file -n NB_ID --json
+```
+
+**步驟 3：等來源處理完成，再提問檢查**
+
+```bash
 uv run notebooklm source wait SOURCE_ID -n NB_ID
 uv run notebooklm ask "列出重要日期、數字與單位" -n NB_ID
+```
 
+**步驟 4：產生素材**
+
+每一行都會用到額度，只執行需要的那幾行，並記下回傳的 `TASK_ID`：
+
+```bash
 uv run notebooklm generate report --prompt-file prompts/report.txt --format custom --language zh_Hant -n NB_ID --json
 uv run notebooklm generate slide-deck --prompt-file prompts/slides.txt --language zh_Hant -n NB_ID --json
 uv run notebooklm generate audio --prompt-file prompts/audio.txt --format deep-dive --language zh_Hant -n NB_ID --json
 uv run notebooklm generate infographic --prompt-file prompts/infographic.txt --orientation portrait --language zh_Hant -n NB_ID --json
 uv run notebooklm generate flashcards "挑出最重要的名詞和數字" --language zh_Hant -n NB_ID --json
 uv run notebooklm generate video --prompt-file prompts/video.txt --style watercolor --language zh_Hant -n NB_ID --json
+```
 
+**步驟 5：等待完成並下載**
+
+```bash
 uv run notebooklm artifact wait TASK_ID -n NB_ID --timeout 1800
 uv run notebooklm download slide-deck output/cotton.pdf -n NB_ID -a TASK_ID --no-clobber
 uv run notebooklm download slide-deck output/cotton.pptx --format pptx -n NB_ID -a TASK_ID --no-clobber
@@ -353,4 +388,4 @@ uv run notebooklm download slide-deck output/cotton.pptx --format pptx -n NB_ID 
 - [ ] 17.5 個棉包、一千多個三通、吐絮率超過 95%
 - [ ] 除草由拖拉機完成，無人機負責後續植保噴灑
 - [ ] 沒有印度、美國的比較
-- [ ] 公開分享前，確認來源影片的使用授權，並標示插圖或語音由 AI 產生
+- [ ] 公開分享前，確認來源的使用授權，並標示插圖或語音由 AI 產生

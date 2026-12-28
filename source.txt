@@ -1,4 +1,4 @@
-DEEPMIND
+本文為作者觀看種棉影片後，以 AI 協助整理的個人心得，並非逐字稿。
 
 #1  0:00–0:35  新疆棉花產量與成本優勢
   - 新疆一年產七百多萬個棉花捲，堆疊高度超過四百米，重達一千五百四十萬噸
@@ -253,6 +253,3 @@ DEEPMIND
 
   💡 AI Commentary
   新疆棉花從曾被列為「植棉禁區」的困境翻轉為今日的重要產區，靠的不是得天獨厚的條件，而是七十多年來工程師、技術員與棉農在寒冷、乾旱、鹽鹼的嚴苛環境中，一步步找到解方，硬是撐起了一座棉山。這份成就的珍貴，正在於它從不是順境中的豐收，而是逆境中掙扎出來的奇蹟。
-
-AI summary, for reference only: the transcript is what was said.
-💡 AI Commentary: third-party AI explanations with added background, not the speaker's words.

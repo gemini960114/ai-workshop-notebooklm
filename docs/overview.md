@@ -1,6 +1,6 @@
 # 課程總覽
 
-這堂課用一份種棉影片的摘要當範例，練習用中文請 AI agent 操作 NotebookLM，做出一整套素材。你不需要背指令。
+這堂課用一份作者以 AI 整理的種棉影片心得當範例，練習用中文請 AI agent 操作 NotebookLM，做出一整套素材。你不需要背指令。
 
 ```text
 你（自然語言）→ AI agent → notebooklm 指令 → NotebookLM → 素材下載到專案資料夾
@@ -24,7 +24,7 @@
 
 - 一個 Google 帳號，用來登入 NotebookLM
 - 一個 AI agent，例如 Claude Code
-- 製作網站和沉浸式語音需年滿 18 歲，其他素材不受影響
+- 簡報、資訊圖表、網站和沉浸式語音需年滿 18 歲，影片和報告有部分功能也有限制，詳見[十種素材總覽](./guide/materials)
 - 範例資料 [source.txt](https://github.com/gemini960114/ai-workshop-notebooklm/blob/main/source.txt)，下載專案時就會附上
 
 ## 三個原則
