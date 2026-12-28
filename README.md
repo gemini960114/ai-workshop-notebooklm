@@ -42,12 +42,18 @@ uv --version
 
 ### 下載專案
 
+先切換到想放專案的資料夾，再執行：
+
 ```bash
-git clone https://github.com/gemini960114/ai-workshop-notebooklm.git
-cd ai-workshop-notebooklm
+git clone --depth 1 --filter=blob:none --sparse https://github.com/gemini960114/ai-workshop-notebooklm.git notebooklm-practice
+cd notebooklm-practice
+git sparse-checkout set scripts
 ```
 
-不想安裝 Git 的話，在 GitHub 頁面按 **Code → Download ZIP**，解壓縮後進入資料夾。
+- 只下載練習需要的檔案，不到 1 MB；範例影片和音檔請直接在[教學網站](https://gemini960114.github.io/ai-workshop-notebooklm/examples)看。
+- 已經有 `notebooklm-practice` 資料夾時，把前兩行的名稱換成別的，例如 `notebooklm-practice2`。
+- 要連教學網站和範例檔一起下載（約 100 MB），改用 `git clone https://github.com/gemini960114/ai-workshop-notebooklm.git`。
+- 不想安裝 Git 的話，在 GitHub 頁面按 **Code → Download ZIP**，解壓縮後進入資料夾；這種方式會包含範例影片和音檔。
 
 ### 自動安裝（推薦）
 
@@ -76,8 +82,17 @@ uv run notebooklm auth check --test
 uv run notebooklm skill install --scope project
 ```
 
-- 最後一行安裝 skill，讓 AI agent 知道怎麼操作 NotebookLM。
-- 已經登入過的電腦，可以跳過 `login` 那行。
+電腦已經登入過、想從頭再練習一次時，下載專案後執行：
+
+```bash
+uv sync --locked
+uv run notebooklm skill install --scope project
+uv run notebooklm login
+uv run notebooklm auth check --test
+```
+
+- 登入會過期。看到 `Cookies may be expired` 時，執行 `uv run notebooklm login` 重新登入，再檢查一次。
+- `skill install` 那行會安裝 skill，讓 AI agent 知道怎麼操作 NotebookLM。
 - 本專案需要 Python 3.12 以上，電腦上沒有時，uv 通常會自動下載。
 - `uv sync --locked` 會照 `uv.lock` 安裝，每個人拿到的套件版本都相同。
 - Debian/Ubuntu 要在 `login` 之前多執行 `uv run playwright install-deps chromium`。
@@ -103,6 +118,6 @@ uv run notebooklm skill install --scope project
 | `source.txt` | 來源資料（種棉影片逐字稿的重點摘要，由作者以 AI 整理） |
 | `CLAUDE.md`、`AGENTS.md` | AI agent 自動讀取的規則（兩份內容相同） |
 | `scripts/` 的 `immersive.py`、`comic.py`、`website.py` | 製作沉浸式語音、漫畫和網站的小程式，由 AI agent 執行 |
-| `docs/`、`package.json`、`scripts/` 的 `.mjs` 檔 | 教學網站，一般練習用不到 |
-| `tests/` | 小程式的離線測試，一般練習用不到 |
+| `docs/`、`package.json`、`scripts/` 的 `.mjs` 檔 | 教學網站，一般練習用不到（精簡下載不含 `docs/`） |
+| `tests/` | 小程式的離線測試，一般練習用不到（精簡下載不含） |
 | `output/` | 做好的素材（製作後才會出現） |
