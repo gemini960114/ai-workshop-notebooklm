@@ -3,7 +3,7 @@
 export const GUIDE_PAGES = [
   { page: 'prepare', title: '開工前準備', sections: ['1', '2'] },
   { page: 'materials', title: '十種素材總覽', sections: ['3'] },
-  { page: 'source', title: '建立筆記本與檢查來源', sections: ['4.1', '4.2', '4.3'] },
+  { page: 'source', title: '檢查來源與建立筆記本', sections: ['4.1', '4.2', '4.3'] },
   { page: 'report-slides', title: '報告與簡報', sections: ['4.4', '4.5', '4.6'] },
   { page: 'audio', title: '語音摘要', sections: ['4.7'] },
   { page: 'charts-quiz', title: '圖表、心智圖、學習卡與測驗', sections: ['4.8', '4.9'] },

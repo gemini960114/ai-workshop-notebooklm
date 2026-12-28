@@ -13,7 +13,7 @@
 | 1 | 下載專案，裝好環境和 skill | [快速安裝](./guide/setup) |
 | 2 | 了解 AI 要遵守的規則（已完成快速安裝可跳過） | [開工前準備](./guide/prepare) |
 | 3 | 認識十種素材，決定要做哪些 | [十種素材總覽](./guide/materials) |
-| 4 | 上傳來源，找出錯誤和矛盾 | [建立筆記本與檢查來源](./guide/source) |
+| 4 | 在自己的電腦檢查來源，整理規則，再建立筆記本 | [檢查來源與建立筆記本](./guide/source) |
 | 5 | 做報告和簡報 | [報告與簡報](./guide/report-slides) |
 | 6 | 做語音摘要 | [語音摘要](./guide/audio) |
 | 7 | 做其他素材 | [圖表、心智圖、學習卡與測驗](./guide/charts-quiz)、[影片、漫畫與網站](./guide/video-comic-web) |

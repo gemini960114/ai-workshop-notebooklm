@@ -21,8 +21,8 @@ hero:
 
 features:
   - icon: 🔍
-    title: 建立筆記本與檢查來源
-    details: 上傳資料，先請 AI 找出矛盾的數字和錯誤，後面的素材才不會一起錯。
+    title: 檢查來源與建立筆記本
+    details: 先請 AI 找出矛盾的數字和錯誤，整理成規則再上傳，後面的素材才不會一起錯。
     link: /guide/source
     linkText: 開始檢查
   - icon: 📄

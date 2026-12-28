@@ -103,8 +103,9 @@ uv run notebooklm auth check --test
 安裝完成後，在這個資料夾**重新開啟 AI agent**，讓它讀到剛裝好的 skill，再貼上：
 
 ```text
-用 source.txt 建立一本 NotebookLM 筆記本「天山棉花 203 天」，已經有同名的就沿用，
-先檢查來源有沒有錯，再做一份給一般大眾看的重點報告。
+先在本機檢查 source.txt 有沒有錯，把問題整理成 rules.txt 讓我確認。
+確認後先建立 NotebookLM 筆記本「天山棉花 203 天」（已經有同名的就沿用），再上傳 source.txt，
+最後生成一份給一般大眾看的重點報告，並遵守 rules.txt 的規則。
 ```
 
 接下來的簡報、語音和可編輯 PowerPoint，請看 [自然語言範例](NotebookLM_自然語言製作素材範例_天山棉花.md)。
