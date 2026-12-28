@@ -5,3 +5,4 @@
 - 素材存到 `output/`，完成後對照來源檢查，有錯就告訴我。
 - 預設使用「天山棉花 203 天」這本筆記本；還沒有就先建立。
 - 不熟指令時，先看 `uv run notebooklm --help`。
+- 沉浸式語音、漫畫、網站用 `scripts/` 的 `immersive.py`、`comic.py`、`website.py`，先看 `--help`；加 `--confirm` 才會送出並用到額度，完成後自動下載。

@@ -112,7 +112,7 @@ const pages = (kind, n) => Array.from({ length: n }, (_, i) => f(`preview/${kind
 
 ## 漫畫
 
-「搶在狂風前通水救棉田」，共 12 頁，可以左右滑動，點圖放大。[怎麼做](./guide/video-comic-web#411-漫畫網頁操作)
+「搶在狂風前通水救棉田」，共 12 頁，可以左右滑動，點圖放大。[怎麼做](./guide/video-comic-web#411-漫畫)
 
 <div class="example-strip" tabindex="0" aria-label="漫畫預覽，可左右捲動">
   <a v-for="(src, i) in pages('comic', 12)" :key="src" :href="src" target="_blank"><img :src="src" :alt="`漫畫第 ${i + 1} 頁`" width="1280" height="720" loading="lazy"></a>
@@ -125,7 +125,7 @@ const pages = (kind, n) => Array.from({ length: n }, (_, i) => f(`preview/${kind
 
 ## 網站與網頁簡報
 
-同一份內容的兩種樣子：NotebookLM 做的長網頁，以及請 AI agent 改成的翻頁版（用 ← → 鍵翻頁）。[怎麼做](./guide/video-comic-web#412-網站網頁操作)
+同一份內容的兩種樣子：NotebookLM 做的長網頁，以及請 AI agent 改成的翻頁版（用 ← → 鍵翻頁）。[怎麼做](./guide/video-comic-web#412-網站)
 
 <p class="example-links">
   <a :href="f('website.html')" target="_blank">開啟網站</a>

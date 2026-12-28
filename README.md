@@ -102,5 +102,7 @@ uv run notebooklm skill install --scope project
 | [NotebookLM_自然語言製作素材範例_天山棉花.md](NotebookLM_自然語言製作素材範例_天山棉花.md) | 每種素材的提示詞範例 |
 | `source.txt` | 來源資料（種棉影片逐字稿的重點摘要，由作者以 AI 整理） |
 | `CLAUDE.md`、`AGENTS.md` | AI agent 自動讀取的規則（兩份內容相同） |
-| `docs/`、`scripts/`、`package.json` | 教學網站，一般練習用不到 |
+| `scripts/` 的 `immersive.py`、`comic.py`、`website.py` | 製作沉浸式語音、漫畫和網站的小程式，由 AI agent 執行 |
+| `docs/`、`package.json`、`scripts/` 的 `.mjs` 檔 | 教學網站，一般練習用不到 |
+| `tests/` | 小程式的離線測試，一般練習用不到 |
 | `output/` | 做好的素材（製作後才會出現） |

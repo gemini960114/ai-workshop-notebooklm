@@ -114,7 +114,7 @@ for (const { page, title, sections: ids } of GUIDE_PAGES) {
 }
 
 // 提示詞速查表：收集教學裡所有 ```text 區塊
-let prompts = '# 提示詞速查表\n\n所有可以直接貼上的提示詞都在這裡，按右上角的按鈕就能複製。標示「網頁」的請貼到 NotebookLM 網頁，其他貼給 AI agent。\n'
+let prompts = '# 提示詞速查表\n\n所有可以直接貼上的提示詞都在這裡，按右上角的按鈕就能複製，再貼給 AI agent。\n'
 let count = 0
 for (const { page, title, sections: ids } of GUIDE_PAGES) {
   const blocks = []
@@ -125,8 +125,7 @@ for (const { page, title, sections: ids } of GUIDE_PAGES) {
       if (buffer) {
         buffer.push(line)
         if (line === '```') {
-          const web = /沉浸式|網頁操作/.test(heading) && !heading.includes('（網頁操作）') ? '（網頁）' : ''
-          blocks.push(`**${heading.replace('（網頁操作）', '（網頁）')}${web}**\n\n${buffer.join('\n')}\n`)
+          blocks.push(`**${heading}**\n\n${buffer.join('\n')}\n`)
           count += 1
           buffer = null
         }
