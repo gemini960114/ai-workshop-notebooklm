@@ -425,7 +425,7 @@ AI agent 大致會這樣做：
 - 之後又做了新素材，說「更新 output/index.html，加入新的成品」就好。
 - 這一步在自己的電腦上處理，不會用到 NotebookLM 額度。
 
-成品範例：[開啟成品目錄網頁](https://gemini960114.github.io/ai-workshop-notebooklm/showcase/index.html)
+成品範例：[看練習成果](https://gemini960114.github.io/ai-workshop-notebooklm/showcase/index.html)
 
 ### 4.14 網頁上可以調整的設定
 

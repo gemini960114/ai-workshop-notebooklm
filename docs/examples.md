@@ -16,11 +16,11 @@ const pages = (kind, n) => Array.from({ length: n }, (_, i) => f(`preview/${kind
 內容沒有逐一修正，可能有錯，請不要直接引用。你可以拿它和範例資料對照，練習找出錯誤。語音、漫畫的對白由 AI 改編，不是當事人原話。
 :::
 
-## 成品目錄網頁
+## 練習成果
 
 把 12 份成品整理成一個網頁，點卡片就能觀看、收聽或下載。這是照教學從頭練習一次的成果，和下面各節的範例是不同批做的。[怎麼做](./guide/showcase#413-把成品整理成一個網頁)
 
-<p class="example-links"><a :href="withBase('/showcase/index.html')" target="_blank">開啟成品目錄網頁</a></p>
+<p class="example-links"><a :href="withBase('/showcase/index.html')" target="_blank">看練習成果</a></p>
 
 ## 報告
 

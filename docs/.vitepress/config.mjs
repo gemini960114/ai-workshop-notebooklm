@@ -5,9 +5,12 @@ import { githubSlugify } from '../../scripts/slugify.mjs'
 const REPO = 'https://github.com/gemini960114/ai-workshop-notebooklm'
 const links = (pages) => GUIDE_PAGES.filter((p) => pages.includes(p.page)).map((p) => ({ text: p.title, link: `/guide/${p.page}` }))
 
+// 靜態網頁（docs/public/showcase），不是 VitePress 頁面，所以另開新分頁
+const showcase = { text: '練習成果', link: '/showcase/index.html', target: '_blank' }
 const start = [
   { text: '課程總覽', link: '/overview' },
   { text: '成品範例', link: '/examples' },
+  showcase,
   { text: '快速安裝', link: '/guide/setup' },
   ...links(['prepare']),
 ]
@@ -39,6 +42,7 @@ export default defineConfig({
       { text: '課程總覽', link: '/overview' },
       { text: '製作素材', items: make },
       { text: '成品範例', link: '/examples' },
+      showcase,
       { text: '提示詞速查表', link: '/guide/prompts' },
     ],
     sidebar: [
