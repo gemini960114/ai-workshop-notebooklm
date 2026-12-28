@@ -56,7 +56,8 @@ cd ai-workshop-notebooklm
 ```text
 請在目前這個資料夾用 uv sync --locked 裝好環境，再安裝 Playwright 的 Chromium。
 專案已經有 pyproject.toml 和 uv.lock，不要重新執行 uv init 或 uv add。
-缺少的工具也一起安裝，需要我登入 Google 時再叫我，最後確認可以連線。
+缺少的工具也一起安裝，需要我登入 Google 時再叫我，並確認可以連線。
+最後執行 uv run notebooklm skill install --scope project，安裝操作 NotebookLM 的 skill。
 ```
 
 - AI agent 要先裝好，它才能幫你安裝其他東西。
@@ -72,8 +73,10 @@ uv sync --locked
 uv run playwright install chromium
 uv run notebooklm login
 uv run notebooklm auth check --test
+uv run notebooklm skill install --scope project
 ```
 
+- 最後一行安裝 skill，讓 AI agent 知道怎麼操作 NotebookLM。
 - 已經登入過的電腦，可以跳過 `login` 那行。
 - 本專案需要 Python 3.12 以上，電腦上沒有時，uv 通常會自動下載。
 - `uv sync --locked` 會照 `uv.lock` 安裝，每個人拿到的套件版本都相同。
@@ -82,7 +85,7 @@ uv run notebooklm auth check --test
 
 ## 2. 開始製作
 
-安裝完成後貼上：
+安裝完成後，在這個資料夾**重新開啟 AI agent**，讓它讀到剛裝好的 skill，再貼上：
 
 ```text
 用 source.txt 建立一本 NotebookLM 筆記本「天山棉花 203 天」，已經有同名的就沿用，

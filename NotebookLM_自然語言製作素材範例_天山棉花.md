@@ -10,33 +10,19 @@
 
 安裝細節與 macOS、Linux 的差別，請看 [NotebookLM_安裝與登入指南.md](NotebookLM_安裝與登入指南.md)。
 
-## 1. 準備專案（方式 C1，只做一次）
+## 1. 準備專案（只做一次）
 
-已照 [README](README.md) 下載專案並安裝好的人，跳過下面這段，從「安裝工具內建的 skill」開始。
+**已照 [README](README.md) 完成安裝的人，請直接跳到 [4.1 建立筆記本](#41-建立筆記本並上傳來源)。** 環境、skill、規則和來源檔 `source.txt`（種棉影片逐字稿的重點摘要，由作者以 AI 整理）都準備好了，在 `ai-workshop-notebooklm` 資料夾開啟 AI agent 就能開始。
 
-```bash
-mkdir project
-cd project
-uv init --bare
-uv add "notebooklm-py[browser]"
-uv run playwright install chromium
-uv run notebooklm login
-uv run notebooklm auth check --test
-```
+想從空資料夾建立自己的專案，請照[安裝與登入指南](NotebookLM_安裝與登入指南.md)的方式 C1 安裝並登入，再做這三件事：
 
-登入要由你本人在瀏覽器完成，不要把密碼或憑證檔交給 AI agent。
-
-接著安裝工具內建的 skill，讓 AI agent 知道怎麼操作 NotebookLM：
-
-```bash
-uv run notebooklm skill install --scope project
-```
-
-最後把來源檔案放進 `project`。本範例使用 `source.txt`（種棉影片逐字稿的重點摘要，由作者以 AI 整理），再從 `project` 啟動 AI agent。
+1. 執行 `uv run notebooklm skill install --scope project`，安裝 skill。
+2. 把自己的來源檔案放進專案資料夾。
+3. 在專案資料夾開啟 AI agent，貼上第 2 節的規則。
 
 ## 2. 第一句話：交代規則
 
-每次開新對話先貼這段，也可以存成 `project/CLAUDE.md` 或 `AGENTS.md`，就不用重貼：
+下載的專案已附上 `CLAUDE.md` 和 `AGENTS.md`，AI agent 會自動讀取，不用再貼。從空資料夾開始的人，每次開新對話先貼這段，或存成專案裡的 `CLAUDE.md` 或 `AGENTS.md`：
 
 ```text
 這個專案用 uv run notebooklm 操作 NotebookLM，產出用繁體中文、台灣用語。
