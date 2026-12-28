@@ -10,6 +10,9 @@ hero:
       text: 開始安裝
       link: /guide/setup
     - theme: alt
+      text: 看成品範例
+      link: /examples
+    - theme: alt
       text: 課程總覽
       link: /overview
     - theme: alt

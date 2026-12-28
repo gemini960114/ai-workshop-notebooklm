@@ -7,6 +7,7 @@ const links = (pages) => GUIDE_PAGES.filter((p) => pages.includes(p.page)).map((
 
 const start = [
   { text: '課程總覽', link: '/overview' },
+  { text: '成品範例', link: '/examples' },
   { text: '快速安裝', link: '/guide/setup' },
   ...links(['prepare']),
 ]
@@ -37,6 +38,7 @@ export default defineConfig({
       { text: '首頁', link: '/' },
       { text: '課程總覽', link: '/overview' },
       { text: '製作素材', items: make },
+      { text: '成品範例', link: '/examples' },
       { text: '提示詞速查表', link: '/guide/prompts' },
     ],
     sidebar: [

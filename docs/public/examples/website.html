@@ -1,0 +1,1683 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="canopy">
+  <title>203天看懂新疆棉花：從北緯44度禁區到全球五分之一產量</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (earth strata) */
+      --background: #faf6ef;
+      --surface-container-low: #f0eae0;
+      --surface-container: #e8e0d2;
+      --surface-container-high: #ddd3c2;
+
+      /* Ink */
+      --on-surface: #2a302b;
+      --on-surface-variant: #4a524b;
+
+      /* Lines */
+      --outline: #737872;
+      --outline-variant: #cbc5b8;
+
+      /* Accents */
+      --primary: #366948;
+      --on-primary: #ffffff;
+      --primary-container: #d8efe0;
+      --on-primary-container: #1f4d30;
+      --secondary: #5c635c;
+      --tertiary: #8f5822;
+      --tertiary-container: #f2d4a7;
+      --on-tertiary-container: #6e3f0c;
+      --error: #b83230;
+      --on-error: #ffffff;
+
+      /* Data series */
+      --data-1: #366948;
+      --data-2: #8f5822;
+      --data-3: #a85438;
+      --data-4: #4b6b78;
+      --data-context: #b5b0a3;
+
+      /* Fonts (Non-Latin script listed first, monospace preserved for codes/numbers) */
+      --font-headline: 'Noto Serif TC', 'Literata', serif;
+      --font-body: 'Noto Sans TC', 'Nunito Sans', sans-serif;
+      --font-label: 'Geist Mono', 'Noto Sans TC', monospace;
+
+      /* Shape */
+      --rounded: 0.625rem;
+      --rounded-lg: 1rem;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --shadow-soft: 0 4px 20px rgb(42 48 43 / 0.06);
+      --shadow-soft-hover: 0 8px 28px rgb(42 48 43 / 0.09);
+      --border-soft: 1px solid rgb(203 197 184 / 0.65);
+      --focus-glow: 0 0 0 4px rgb(54 105 72 / 0.18);
+
+      /* Shared semantic tokens */
+      --positive: #2c6e49;
+      --warning: #9c5d19;
+      --focus: #366948;
+
+      /* Narrative type scale */
+      --display-size: clamp(2.125rem, 1.35rem + 3vw, 3.375rem);
+      --headline-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.125rem);
+      --subhead-size: clamp(1.125rem, 1.02rem + 0.45vw, 1.375rem);
+      --body-size: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-2xl);
+      padding: var(--space-xl) var(--space-lg) var(--space-3xl);
+      max-width: 1120px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+      box-shadow: var(--focus-glow);
+    }
+
+    /* Typography */
+    h1, h2, h3 {
+      font-family: var(--font-headline);
+      color: var(--on-surface);
+      margin: 0;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    h1 {
+      font-size: var(--display-size);
+      letter-spacing: -0.01em;
+    }
+    h2 {
+      font-size: var(--headline-size);
+    }
+    h3 {
+      font-size: var(--subhead-size);
+    }
+    p {
+      margin: 0;
+      max-width: 65ch;
+      color: var(--on-surface);
+    }
+    .kicker {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--tertiary);
+      margin-bottom: var(--space-sm);
+    }
+    .mono-num {
+      font-family: var(--font-label);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.02em;
+    }
+    .muted {
+      color: var(--on-surface-variant);
+    }
+
+    /* Cards (Canopy flat loam vs pale-leaf highlight vs interactive soft shadow) */
+    .card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      border: 0;
+    }
+    .card.is-leaf-highlight {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .card.is-leaf-highlight h2,
+    .card.is-leaf-highlight h3,
+    .card.is-leaf-highlight p {
+      color: var(--on-primary-container);
+    }
+    .card.is-interactive {
+      box-shadow: var(--shadow-soft);
+      transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+    .card.is-interactive:hover {
+      box-shadow: var(--shadow-soft-hover);
+    }
+
+    /* Hero & Orientation */
+    .hero {
+      display: grid;
+      gap: var(--space-lg);
+      padding-top: var(--space-sm);
+    }
+    .hero-lede {
+      font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+      color: var(--on-surface-variant);
+      max-width: 62ch;
+      line-height: 1.65;
+    }
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      padding-top: var(--space-xs);
+    }
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded-full);
+      border: var(--border-soft);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-size: var(--label-size);
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .nav-pill:hover {
+      background: var(--surface-container);
+      transform: translateY(-1px);
+    }
+
+    /* Almanac Season Strip (Canopy defining treatment) */
+    .season-strip {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+    .season-strip-meta {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .season-strip-title {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+    }
+    .season-strip-sub {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+    .season-cells {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .season-cell {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      min-width: 34px;
+      height: 30px;
+      padding: 0 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+      background: var(--surface-container-high);
+      color: var(--secondary);
+      border: 0;
+    }
+    .season-cell.is-prep {
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+      font-weight: 700;
+    }
+    .season-cell.is-grow {
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-weight: 600;
+      border: var(--border-soft);
+    }
+    .season-cell.is-peak {
+      background: var(--primary);
+      color: var(--on-primary);
+      font-weight: 700;
+    }
+
+    /* Headline Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+    .stat-card {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .stat-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+    .card.is-leaf-highlight .stat-label {
+      color: var(--on-primary-container);
+    }
+    .stat-value {
+      font-family: var(--font-headline);
+      font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.35rem);
+      font-weight: 700;
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+    }
+    .card.is-leaf-highlight .stat-value {
+      color: var(--on-primary-container);
+    }
+    .stat-note {
+      font-size: var(--label-size);
+      color: var(--tertiary);
+      font-weight: 600;
+    }
+    .card.is-leaf-highlight .stat-note {
+      color: var(--on-primary-container);
+      opacity: 0.9;
+    }
+
+    /* Section Header */
+    .section-block {
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .section-head {
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .section-intro {
+      color: var(--on-surface-variant);
+      max-width: 65ch;
+    }
+
+    /* Cost & Scale Comparison (Section 1) */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: var(--space-lg);
+      align-items: start;
+    }
+    .bar-compare-list {
+      display: grid;
+      gap: var(--space-md);
+      margin-top: var(--space-sm);
+    }
+    .bar-item {
+      display: grid;
+      gap: 6px;
+    }
+    .bar-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      font-size: 0.9375rem;
+    }
+    .bar-track {
+      height: 14px;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-high);
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: var(--rounded-full);
+      transition: width var(--dur-long) var(--ease-out);
+    }
+    .bar-fill.is-primary { background: var(--data-1); }
+    .bar-fill.is-ochre { background: var(--data-2); }
+    .bar-fill.is-slate { background: var(--data-4); }
+
+    /* Interactive Jargon / Glossary Bar */
+    .glossary-box {
+      background: var(--surface-container);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .glossary-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .glossary-btn {
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--border-soft);
+      background: var(--background);
+      color: var(--on-surface);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .glossary-btn:hover {
+      background: var(--surface-container-high);
+    }
+    .glossary-btn[aria-pressed="true"] {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: transparent;
+    }
+    .glossary-answer {
+      background: var(--background);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      border: var(--border-soft);
+      font-size: 0.95rem;
+      color: var(--on-surface);
+    }
+
+    /* Interactive 203-Day Timeline Explorer */
+    .timeline-shell {
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .stage-tabs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(155px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .stage-tab {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+      min-height: 68px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--border-soft);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      text-align: left;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .stage-tab:hover {
+      background: var(--surface-container);
+      transform: translateY(-1px);
+    }
+    .stage-tab.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: transparent;
+      box-shadow: var(--shadow-soft);
+    }
+    .stage-tab-date {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      opacity: 0.85;
+    }
+    .stage-tab-name {
+      font-weight: 700;
+      font-size: 0.9375rem;
+    }
+
+    .stage-detail-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      gap: var(--space-lg);
+      container-type: inline-size;
+    }
+    .stage-detail-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--border-soft);
+    }
+    .stage-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 12px;
+      border-radius: var(--rounded-full);
+      font-size: var(--label-size);
+      font-weight: 700;
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+    }
+    .stage-controls {
+      display: flex;
+      gap: var(--space-sm);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded);
+      border: 0;
+      font-size: 0.9375rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn-primary:hover {
+      background: var(--on-primary-container);
+    }
+    .btn-secondary {
+      background: var(--surface-container);
+      color: var(--on-surface);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-container-high);
+    }
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .stage-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+    @container (max-width: 680px) {
+      .stage-pillars { grid-template-columns: 1fr; }
+    }
+    .pillar-box {
+      background: var(--background);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      border: var(--border-soft);
+      display: grid;
+      gap: var(--space-xs);
+      align-content: start;
+    }
+    .pillar-tag {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--tertiary);
+    }
+    .pillar-box.is-tech .pillar-tag { color: var(--primary); }
+    .pillar-box.is-human .pillar-tag { color: var(--data-4); }
+
+    .stage-metrics-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+    }
+    .mini-metric {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      display: grid;
+      gap: 2px;
+    }
+    .mini-metric-val {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.125rem;
+      color: var(--on-surface);
+    }
+    .mini-metric-lbl {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    /* Section 3: Interactive Precision Tech Schematic */
+    .tech-switcher {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .tech-tab {
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--border-soft);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: 0.9375rem;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .tech-tab.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: transparent;
+    }
+    .tech-panel {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: var(--space-lg);
+      align-items: center;
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      box-shadow: var(--shadow-soft);
+    }
+    .svg-stage {
+      background: var(--background);
+      border-radius: var(--rounded);
+      border: var(--border-soft);
+      padding: var(--space-md);
+      min-height: 290px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .svg-stage svg {
+      width: 100%;
+      height: auto;
+      max-height: 300px;
+      display: block;
+    }
+    .tech-copy {
+      display: grid;
+      gap: var(--space-md);
+    }
+    .tech-bullets {
+      margin: 0;
+      padding-left: 1.25rem;
+      display: grid;
+      gap: var(--space-sm);
+      color: var(--on-surface-variant);
+    }
+    .tech-bullets strong {
+      color: var(--on-surface);
+    }
+
+    /* Section 4: Scale Simulator + Yield Reality */
+    .sim-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .sim-controls {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: var(--space-md);
+      align-items: end;
+    }
+    .control-group {
+      display: grid;
+      gap: 6px;
+    }
+    .control-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+    .range-input {
+      width: 100%;
+      height: 44px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+    .num-input {
+      width: 120px;
+      min-height: 44px;
+      padding: 0 var(--space-sm);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline);
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-label);
+      font-size: 1rem;
+      font-weight: 600;
+    }
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .sim-results {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .sim-stat {
+      background: var(--background);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      border: var(--border-soft);
+      display: grid;
+      gap: 4px;
+    }
+    .sim-stat-val {
+      font-family: var(--font-headline);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Historical Yield Chart */
+    .chart-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .yield-chart-wrap {
+      min-height: 240px;
+    }
+    .yield-chart-wrap svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Barriers & Breakthroughs Table / Cards */
+    .barrier-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+    .barrier-card {
+      display: grid;
+      gap: var(--space-sm);
+      align-content: start;
+    }
+    .barrier-pill {
+      display: inline-block;
+      width: fit-content;
+      padding: 3px 10px;
+      border-radius: var(--rounded-full);
+      font-size: var(--label-size);
+      font-weight: 700;
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+    }
+
+    /* 30-Second Quick Check */
+    .quiz-grid {
+      display: grid;
+      gap: var(--space-md);
+    }
+    .quiz-card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .quiz-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .quiz-opt {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--border-soft);
+      background: var(--background);
+      color: var(--on-surface);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .quiz-opt:hover {
+      background: var(--surface-container-high);
+    }
+    .quiz-opt.is-correct {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--primary);
+    }
+    .quiz-opt.is-wrong {
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+    }
+    .quiz-feedback {
+      font-size: 0.9375rem;
+      color: var(--on-surface-variant);
+      padding-top: 4px;
+    }
+
+    /* Footer */
+    .source-footer {
+      border-top: var(--border-soft);
+      padding-top: var(--space-lg);
+      display: grid;
+      gap: var(--space-xs);
+      color: var(--on-surface-variant);
+      font-size: var(--label-size);
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 820px) {
+      .split-grid,
+      .tech-panel {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md) var(--space-md) var(--space-2xl);
+        gap: var(--space-xl);
+      }
+      .stage-detail-card,
+      .sim-card,
+      .chart-card,
+      .tech-panel {
+        padding: var(--space-lg);
+      }
+      .sim-controls {
+        grid-template-columns: 1fr;
+      }
+      .num-input {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+
+    <!-- HERO & 3-SECOND ORIENTATION -->
+    <header class="hero">
+      <div>
+        <span class="kicker">新手圖解導讀 ・ 新疆百畝棉田 203 天實戰紀實</span>
+        <h1>為什麼全球五分之一的棉花，長在曾經的「植棉禁區」？</h1>
+      </div>
+      <p class="hero-lede">
+        新疆一年產出超過七百萬個兩噸重的棉花捲，撐起中國九成以上、全球約五分之一的棉花供應。為了看懂這個奇蹟背後到底靠什麼運作，實測團隊在天山腳下租了 100 畝地，從三月種到十月，歷經 203 天、七級狂風與聖嬰熱浪——帶你一次看懂新疆棉花的成本優勢、智慧農機與真實代價。
+      </p>
+
+      <!-- Canopy Phenology Strip -->
+      <div class="season-strip" aria-label="新疆棉田 203 天農事週期表">
+        <div class="season-strip-meta">
+          <span class="season-strip-title">203 DAYS ・ 3月23日播種 → 10月12日採收</span>
+          <span class="season-strip-sub">暖黃為春播搶工期，淺綠為生長期管理，深綠為成熟採收月</span>
+        </div>
+        <div class="season-cells">
+          <span class="season-cell" title="1月 休耕">1月</span>
+          <span class="season-cell" title="2月 休耕">2月</span>
+          <span class="season-cell is-prep" title="3月 整地與搶工春播">3月</span>
+          <span class="season-cell is-prep" title="4月 春播窗口期與出苗">4月</span>
+          <span class="season-cell is-grow" title="5月 倒春寒除草與中耕">5月</span>
+          <span class="season-cell is-grow" title="6月 無人植保作業">6月</span>
+          <span class="season-cell is-grow" title="7月 一葉一心打頂">7月</span>
+          <span class="season-cell is-grow" title="8月 棉鈴膨大">8月</span>
+          <span class="season-cell is-peak" title="9月 脫葉劑催熟吐絮">9月</span>
+          <span class="season-cell is-peak" title="10月 機械採收過磅">10月</span>
+          <span class="season-cell" title="11月 休耕">11月</span>
+          <span class="season-cell" title="12月 休耕">12月</span>
+        </div>
+      </div>
+
+      <!-- Quick Jump Navigation -->
+      <nav class="quick-nav" aria-label="章節快速跳轉">
+        <button type="button" class="nav-pill" onclick="jumpToSection('sec-scale')">1. 產量與成本有多誇張</button>
+        <button type="button" class="nav-pill" onclick="jumpToSection('sec-timeline')">2. 203 天種棉全流程</button>
+        <button type="button" class="nav-pill" onclick="jumpToSection('sec-tech')">3. 黑科技農機怎麼運作</button>
+        <button type="button" class="nav-pill" onclick="jumpToSection('sec-yield')">4. 收成試算與產量真相</button>
+        <button type="button" class="nav-pill" onclick="jumpToSection('sec-history')">5. 如何打破北緯44度禁區</button>
+      </nav>
+    </header>
+
+    <!-- HEADLINE STATS -->
+    <section aria-label="核心數據總覽" class="stats-grid reveal">
+      <article class="card is-leaf-highlight stat-card">
+        <span class="stat-label">全球與全國佔比</span>
+        <span class="stat-value mono-num">~20% / &gt;90%</span>
+        <span class="stat-note">年產 700 多萬個棉花捲・總重 1,540 萬噸</span>
+      </article>
+      <article class="card stat-card">
+        <span class="stat-label">實地實驗規模</span>
+        <span class="stat-value mono-num">100 畝 / 203 天</span>
+        <span class="stat-note">天山腳下寬百米、長逾五百米棉田</span>
+      </article>
+      <article class="card stat-card">
+        <span class="stat-label">最終過磅收成</span>
+        <span class="stat-value mono-num">430 公斤/畝</span>
+        <span class="stat-note">共 17.5 個棉捲・通過優質棉評級</span>
+      </article>
+    </section>
+
+    <!-- SECTION 1: GLOBAL SCALE & JARGON EXPLAINER -->
+    <section id="sec-scale" class="section-block reveal">
+      <div class="section-head">
+        <span class="kicker">重點一 ・ 為什麼非看新疆不可</span>
+        <h2>同樣種出 1,540 萬噸棉花，新疆只花不到美國四成的成本</h2>
+        <p class="section-intro">
+          新疆一年產出的 700 多萬個棉花捲，每個重約 2 噸（可做 700 多件衛衣），疊起來高度超過 400 公尺。關鍵不只是量多，而是極高的土地與成本效率。
+        </p>
+      </div>
+
+      <div class="split-grid">
+        <div class="card">
+          <h3>產出等量棉花（1,540 萬噸）的代價比較</h3>
+          <p class="muted" style="margin-top: var(--space-xs); font-size: 0.9375rem;">
+            新疆透過高度集約化與機械化，用更低投入換出中國九成以上的棉花。
+          </p>
+          <div class="bar-compare-list">
+            <div class="bar-item">
+              <div class="bar-item-top">
+                <strong>美國成本投入</strong>
+                <span class="mono-num">9,784 萬美元</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill is-slate" style="width: 100%;"></div>
+              </div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-item-top">
+                <strong>新疆成本投入</strong>
+                <span class="mono-num">約 3,800 多萬</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill is-primary" style="width: 39%;"></div>
+              </div>
+            </div>
+            <div class="bar-item" style="padding-top: var(--space-xs); border-top: var(--border-soft);">
+              <div class="bar-item-top">
+                <strong>土地消耗對比：印度需用面積</strong>
+                <span class="mono-num">2 億畝土地</span>
+              </div>
+              <p class="muted" style="font-size: var(--label-size);">
+                新疆全區目前靠機械化種出 3,000 多萬畝棉田，單位面積效率遠高於傳統散戶耕作。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>新手門外漢的現場挑戰書</h3>
+          <p style="margin-top: var(--space-xs);">
+            村委會表示這塊高產田去年<strong>畝產達 500 公斤</strong>。但跟隨父親種棉近二十年的經營者<strong>老王</strong>潑了盆冷水：「新手沒經驗很可能賠錢，四月到十月非常辛苦，500 公斤簡直天方夜譚。」
+          </p>
+          <p style="margin-top: var(--space-sm);">
+            團隊已經簽了合約無法反悔，只能請出擁有十多年實戰經驗的技術員<strong>郭師傅</strong>手把手指導。這場從零開始的實驗，正好幫我們拆解新手也能開農機、卻依然「靠天吃飯」的真實現場。
+          </p>
+        </div>
+      </div>
+
+      <!-- Plain-language jargon helper -->
+      <div class="glossary-box" aria-label="新手名詞白話翻譯">
+        <div>
+          <strong>第一次看種棉？點一下立刻看懂行話（點擊切換說明）</strong>
+        </div>
+        <div class="glossary-pills" role="group" aria-label="棉田常用術語">
+          <button type="button" class="glossary-btn" aria-pressed="true" onclick="selectGlossary('mu', this)">1 畝與畝產</button>
+          <button type="button" class="glossary-btn" aria-pressed="false" onclick="selectGlossary('film', this)">地膜與滴灌帶</button>
+          <button type="button" class="glossary-btn" aria-pressed="false" onclick="selectGlossary('santong', this)">三通接頭</button>
+          <button type="button" class="glossary-btn" aria-pressed="false" onclick="selectGlossary('topping', this)">一葉一心打頂</button>
+          <button type="button" class="glossary-btn" aria-pressed="false" onclick="selectGlossary('boll', this)">吐絮與脫葉劑</button>
+        </div>
+        <div id="glossary-output" class="glossary-answer" role="region" aria-live="polite">
+          <strong>1 畝與畝產：</strong>「畝」是土地面積單位（約 667 平方公尺）。這塊 100 畝棉田寬約 100 公尺、長超過 500 公尺。「畝產 430 公斤」代表平均每 1 畝地收成 430 公斤棉花。
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: INTERACTIVE 203-DAY TIMELINE -->
+    <section id="sec-timeline" class="section-block reveal">
+      <div class="section-head">
+        <span class="kicker">重點二 ・ 從春天種到秋天</span>
+        <h2>203 天棉田實戰：機械化省了力，卻還是得跟老天爺搶時間</h2>
+        <p class="section-intro">
+          點選下方六個關鍵階段，一次看懂每個時期「遇到什麼天災難題」、「用什麼機械解法」，以及老農夫為什麼說「種地會挑人」。
+        </p>
+      </div>
+
+      <div class="timeline-shell">
+        <div class="stage-tabs" role="tablist" aria-label="種棉六大階段">
+          <button type="button" role="tab" aria-selected="true" class="stage-tab is-active" id="tab-0" onclick="selectStage(0)">
+            <span class="stage-tab-date">STAGE 01 ・ 3月下旬</span>
+            <span class="stage-tab-name">北斗 45° 整地</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="stage-tab" id="tab-1" onclick="selectStage(1)">
+            <span class="stage-tab-date">STAGE 02 ・ 15天窗口</span>
+            <span class="stage-tab-name">搶工春播與夜灌</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="stage-tab" id="tab-2" onclick="selectStage(2)">
+            <span class="stage-tab-date">STAGE 03 ・ 4–5月</span>
+            <span class="stage-tab-name">倒春寒與除草測試</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="stage-tab" id="tab-3" onclick="selectStage(3)">
+            <span class="stage-tab-date">STAGE 04 ・ 4–7月</span>
+            <span class="stage-tab-name">無人植保與雷射打頂</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="stage-tab" id="tab-4" onclick="selectStage(4)">
+            <span class="stage-tab-date">STAGE 05 ・ 8–9月</span>
+            <span class="stage-tab-name">棉鈴膨大與脫葉</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" class="stage-tab" id="tab-5" onclick="selectStage(5)">
+            <span class="stage-tab-date">STAGE 06 ・ 10月12日</span>
+            <span class="stage-tab-name">六行機採收過磅</span>
+          </button>
+        </div>
+
+        <article id="stage-detail" class="stage-detail-card" role="tabpanel" aria-live="polite">
+          <!-- Populated dynamically and initialized on load -->
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: INTERACTIVE PRECISION TECH SCHEMATICS -->
+    <section id="sec-tech" class="section-block reveal">
+      <div class="section-head">
+        <span class="kicker">重點三 ・ 新手也能操作的關鍵</span>
+        <h2>三大農業黑科技拆解：機器怎麼把誤差壓到「釐米級」？</h2>
+        <p class="section-intro">
+          新疆棉田之所以能由極少人力管理上百畝地，靠的是整地、播種、採收三個環節的高度自動化。切換下方示意圖看懂運作原理。
+        </p>
+      </div>
+
+      <div class="tech-switcher" role="tablist" aria-label="三大農機原理切換">
+        <button type="button" role="tab" aria-selected="true" class="tech-tab is-active" id="tech-btn-0" onclick="selectTech(0)">1. 北斗 45° 交叉整地</button>
+        <button type="button" role="tab" aria-selected="false" class="tech-tab" id="tech-btn-1" onclick="selectTech(1)">2. 四合一鋪膜滴灌播種</button>
+        <button type="button" role="tab" aria-selected="false" class="tech-tab" id="tech-btn-2" onclick="selectTech(2)">3. 六行國產採棉機</button>
+      </div>
+
+      <div class="tech-panel">
+        <div id="tech-svg-stage" class="svg-stage" aria-label="農機運作原理圖解">
+          <!-- Interactive SVG injected by JS -->
+        </div>
+        <div id="tech-copy" class="tech-copy">
+          <!-- Description injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SCALE SIMULATOR + YIELD REALITY -->
+    <section id="sec-yield" class="section-block reveal">
+      <div class="section-head">
+        <span class="kicker">重點四 ・ 數據與現實的落差</span>
+        <h2>最後收成 430 公斤/畝：為什麼沒達到 500 公斤目標？</h2>
+        <p class="section-intro">
+          100 畝地共收成 17.5 個棉捲，過磅確定畝產 430 公斤並通過「優質棉評級」——對新手已是不錯的成績，但距離去年紀錄仍差 70 公斤。原因不在機器偷懶，而在天災與細節。
+        </p>
+      </div>
+
+      <!-- Historical & Experimental Yield Chart -->
+      <div class="chart-card">
+        <div>
+          <h3>從 37.6 到 430 公斤：七十多年來的畝產跳躍</h3>
+          <p class="muted" style="font-size: 0.9375rem; margin-top: 4px;">
+            單位：公斤／畝（2026 百畝實驗田雖受聖嬰高溫影響減產，仍是七十多年前的 11 倍以上）
+          </p>
+        </div>
+        <div class="yield-chart-wrap" id="yield-chart-container">
+          <svg viewBox="0 0 680 230" role="img" aria-label="新疆棉花歷史與實驗田畝產比較圖">
+            <!-- Horizontal gridlines -->
+            <line x1="60" y1="185" x2="640" y2="185" stroke="var(--outline-variant)" stroke-width="1" />
+            <line x1="60" y1="145" x2="640" y2="145" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="4 4" />
+            <line x1="60" y1="105" x2="640" y2="105" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="4 4" />
+            <line x1="60" y1="65" x2="640" y2="65" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="4 4" />
+            <line x1="60" y1="25" x2="640" y2="25" stroke="var(--outline-variant)" stroke-width="1" stroke-dasharray="4 4" />
+
+            <!-- Y axis labels -->
+            <text x="48" y="189" text-anchor="end" font-family="var(--font-label)" font-size="12" fill="var(--on-surface-variant)">0</text>
+            <text x="48" y="149" text-anchor="end" font-family="var(--font-label)" font-size="12" fill="var(--on-surface-variant)">150</text>
+            <text x="48" y="109" text-anchor="end" font-family="var(--font-label)" font-size="12" fill="var(--on-surface-variant)">300</text>
+            <text x="48" y="69" text-anchor="end" font-family="var(--font-label)" font-size="12" fill="var(--on-surface-variant)">450</text>
+            <text x="48" y="29" text-anchor="end" font-family="var(--font-label)" font-size="12" fill="var(--on-surface-variant)">600</text>
+
+            <!-- Bar 1: 70+ years ago (37.6 kg -> height ~10px) -->
+            <rect x="115" y="175" width="90" height="10" rx="4" fill="var(--data-context)" />
+            <text x="160" y="167" text-anchor="middle" font-family="var(--font-label)" font-size="13" font-weight="600" fill="var(--on-surface)">37.6 kg</text>
+            <text x="160" y="206" text-anchor="middle" font-family="var(--font-body)" font-size="13" font-weight="600" fill="var(--on-surface)">70 多年前新疆</text>
+            <text x="160" y="223" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">總產僅 1.8 萬噸（佔全國 1.2%）</text>
+
+            <!-- Bar 2: 2026 Experiment (430 kg -> 430/600 * 160 = 114.6px) -->
+            <rect x="295" y="70" width="90" height="115" rx="6" fill="var(--data-1)" />
+            <text x="340" y="62" text-anchor="middle" font-family="var(--font-label)" font-size="14" font-weight="700" fill="var(--primary)">430 kg</text>
+            <text x="340" y="206" text-anchor="middle" font-family="var(--font-body)" font-size="13" font-weight="700" fill="var(--primary)">本次百畝實驗田</text>
+            <text x="340" y="223" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">聖嬰高溫影響・通過優質棉評級</text>
+
+            <!-- Bar 3: Target Record (500 kg -> 500/600 * 160 = 133.3px) -->
+            <rect x="475" y="52" width="90" height="133" rx="6" fill="var(--data-2)" />
+            <text x="520" y="44" text-anchor="middle" font-family="var(--font-label)" font-size="13" font-weight="600" fill="var(--tertiary)">500 kg</text>
+            <text x="520" y="206" text-anchor="middle" font-family="var(--font-body)" font-size="13" font-weight="600" fill="var(--on-surface)">去年村委會高產紀錄</text>
+            <text x="520" y="223" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">老王口中新手難及的「天方夜譚」</text>
+          </svg>
+        </div>
+
+        <div class="split-grid" style="margin-top: var(--space-sm);">
+          <div class="pillar-box">
+            <span class="pillar-tag">減產主因一：聖嬰現象持續高溫</span>
+            <p>夏天受聖嬰（厄爾尼諾）現象影響，新疆多地持續高溫，造成不少棉花<strong>授粉失敗</strong>，棉鈴生長受阻，全區棉農普遍面臨減產風險。</p>
+          </div>
+          <div class="pillar-box">
+            <span class="pillar-tag">減產主因二：春寒與地頭細節</span>
+            <p>春末「倒春寒」拖慢出苗，加上新手在地頭邊角的管理不如老農精細，以及部分棉桃遲開，都拉開了與 500 公斤紀錄的 70 公斤差距。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Scale Simulator -->
+      <div class="sim-card">
+        <div>
+          <h3>互動換算器：如果在新疆種一片棉田，規模有多驚人？</h3>
+          <p class="muted" style="font-size: 0.9375rem; margin-top: 4px;">
+            依本次實測數據（畝產 430 公斤、單捲約 2.5 噸、採棉機日採 500 畝等於千名人工、每百畝約需千個三通）即時推算。
+          </p>
+        </div>
+
+        <div class="preset-row" role="group" aria-label="預設規模情境">
+          <button type="button" class="btn btn-secondary" onclick="setAreaPreset(100)">本次實驗田（100 畝）</button>
+          <button type="button" class="btn btn-secondary" onclick="setAreaPreset(500)">採棉機單日極限（500 畝）</button>
+          <button type="button" class="btn btn-secondary" onclick="setAreaPreset(1500)">大型合作社片區（1,500 畝）</button>
+        </div>
+
+        <div class="sim-controls">
+          <div class="control-group">
+            <label class="control-label" for="area-slider">棉田面積（畝）：拖動滑桿或直接輸入數值（10 – 2,000 畝）</label>
+            <input type="range" id="area-slider" class="range-input" min="10" max="2000" step="10" value="100" oninput="syncFromSlider(this.value)">
+          </div>
+          <div class="control-group">
+            <label class="control-label" for="area-number">輸入畝數</label>
+            <input type="number" id="area-number" class="num-input" min="10" max="2000" step="10" value="100" oninput="syncFromNumber(this.value)">
+          </div>
+        </div>
+
+        <div class="sim-results" aria-live="polite">
+          <div class="sim-stat">
+            <span class="stat-label">預估總產量（以 430 公斤/畝計）</span>
+            <span id="sim-tons" class="sim-stat-val">43.0 噸</span>
+            <span class="muted" style="font-size: var(--label-size);">約等於 <span id="sim-rolls">17.5</span> 個大型棉捲</span>
+          </div>
+          <div class="sim-stat">
+            <span class="stat-label">約可製成衛衣數量</span>
+            <span id="sim-hoodies" class="sim-stat-val">15,050 件</span>
+            <span class="muted" style="font-size: var(--label-size);">依 2 噸棉花捲可做 700+ 件推估</span>
+          </div>
+          <div class="sim-stat">
+            <span class="stat-label">六行採棉機作業時間</span>
+            <span id="sim-days" class="sim-stat-val">0.2 天</span>
+            <span class="muted" style="font-size: var(--label-size);">約抵 <span id="sim-workers">200</span> 名人工採棉一天</span>
+          </div>
+          <div class="sim-stat">
+            <span class="stat-label">春播須手動插接三通</span>
+            <span id="sim-tees" class="sim-stat-val">1,000+ 個</span>
+            <span class="muted" style="font-size: var(--label-size);">每百畝須連通 100 多條滴灌帶</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: BREAKING THE 44°N FORBIDDEN ZONE -->
+    <section id="sec-history" class="section-block reveal">
+      <div class="section-head">
+        <span class="kicker">重點五 ・ 七十年的逆境突圍</span>
+        <h2>從不佔天時地利，怎麼硬是在北緯 44 度種出三千萬畝棉海？</h2>
+        <p class="section-intro">
+          新疆看似地大物博，扣除高山、沙漠與戈壁後，真正能種棉花的土地非常有限；北緯 44 度以北更曾被外國專家列為「植棉禁區」。今日的產量不是老天賞飯，而是三道極端限制被逐一破解的結果。
+        </p>
+      </div>
+
+      <div class="barrier-grid">
+        <article class="card barrier-card">
+          <span class="barrier-pill">難題 1 ・ 寒冷與熱量不足</span>
+          <h3>早熟棉種 ＋ 保溫地膜</h3>
+          <p>
+            高緯度地區無霜期短、春天常有倒春寒。工程師培育出<strong>早熟品種</strong>，再用播種機鋪上一層薄薄的<strong>保溫地膜</strong>，幫土壤鎖住熱量，硬是把棉花生長季搶出來。
+          </p>
+        </article>
+        <article class="card barrier-card">
+          <span class="barrier-pill">難題 2 ・ 乾旱缺水與鹽鹼地</span>
+          <h3>膜下精準滴灌技術</h3>
+          <p>
+            在大水漫灌行不通的乾燥戈壁邊緣，改採<strong>膜下滴灌帶</strong>：水與養分直接送到棉株根部，減少蒸發並抑制鹽鹼反撲，讓貧瘠荒地也能穩產。
+          </p>
+        </article>
+        <article class="card barrier-card">
+          <span class="barrier-pill">難題 3 ・ 規模龐大與採收人力缺口</span>
+          <h3>北斗導航 ＋ 國產採棉機</h3>
+          <p>
+            七十年間從人工彎腰撿棉，進化到<strong>北斗自動駕駛</strong>、<strong>22 米無人植保機</strong>、<strong>雷射打頂機器人</strong>與<strong>六行採棉機</strong>，才讓天山南北撐起三千多萬畝棉田。
+          </p>
+        </article>
+      </div>
+
+      <aside class="card" style="background: var(--surface-container);">
+        <h3>回到土地本身：人與技術缺一不可</h3>
+        <p style="margin-top: var(--space-xs);">
+          看著整車滿載的棉捲，種了一輩子棉花的郭師傅很少抬頭看旁邊壯麗的天山雪峰——對旅人是奇觀，對棉農只是日復一日的生活。臨別前他反覆叮囑<strong>「棉卷時刻注意防水防火」</strong>。現代農機讓門外漢第一天就能開上拖拉機，但真正把棉花種進土裡、搶在七級狂風前接完一千個三通的，依然是技術員十幾年的扳手手感，和七十年來無數棉農不肯向逆境認輸的耐力。
+        </p>
+      </aside>
+    </section>
+
+    <!-- QUICK 30-SECOND CHECK -->
+    <section aria-label="30秒重點快篩" class="section-block reveal">
+      <div class="section-head">
+        <span class="kicker">30 秒重點快篩</span>
+        <h2>測測看：剛才的重點你記住了嗎？</h2>
+      </div>
+      <div class="quiz-grid">
+        <div class="quiz-card">
+          <strong>1. 春播時為什麼團隊要熬夜到凌晨一點多、手指腫痛也要急著通水滴灌？</strong>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" onclick="checkQuiz(0, false, this)">為了搶在棉花開花前施肥</button>
+            <button type="button" class="quiz-opt" onclick="checkQuiz(0, true, this)">氣象預報隔天將刮 5–9 級大風，沒固定通水地膜會全被吹走</button>
+            <button type="button" class="quiz-opt" onclick="checkQuiz(0, false, this)">因為深夜水壓比較便宜</button>
+          </div>
+          <div id="quiz-fb-0" class="quiz-feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="quiz-card">
+          <strong>2. 棉花七月「打頂」以及九月噴「脫葉劑」，分別是為了什麼？</strong>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" onclick="checkQuiz(1, true, this)">打頂把養分留給棉鈴；脫葉防止綠葉遮光並避免碎屑混入機採棉花</button>
+            <button type="button" class="quiz-opt" onclick="checkQuiz(1, false, this)">為了讓棉花長得越高越好採收</button>
+            <button type="button" class="quiz-opt" onclick="checkQuiz(1, false, this)">純粹為了消滅雜草</button>
+          </div>
+          <div id="quiz-fb-1" class="quiz-feedback" aria-live="polite"></div>
+        </div>
+
+        <div class="quiz-card">
+          <strong>3. 本次 100 畝實驗田最終畝產 430 公斤，為什麼沒有達到原本 500 公斤的目標？</strong>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" onclick="checkQuiz(2, false, this)">採棉機損壞嚴重、漏採了一半</button>
+            <button type="button" class="quiz-opt" onclick="checkQuiz(2, false, this)">沒有使用北斗導航整地</button>
+            <button type="button" class="quiz-opt" onclick="checkQuiz(2, true, this)">受聖嬰現象高溫影響導致部分授粉失敗，加上倒春寒與邊角細節</button>
+          </div>
+          <div id="quiz-fb-2" class="quiz-feedback" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="source-footer">
+      <strong>資料來源說明</strong>
+      <span>整理自「星球研究所」2026 年 12 月 24 日發布之新疆種棉實測影片重點摘要與補充解說。</span>
+      <span>所有實驗數字（100 畝、203 天、430 公斤/畝、17.5 個棉捲等）與歷史對比均依原始摘要呈現。</span>
+    </footer>
+  </main>
+
+  <script>
+    const glossaryData = {
+      mu: `<strong>1 畝與畝產：</strong>「畝」是中國常用的農地面積單位（1 畝約 667 平方公尺）。這次實驗的 100 畝棉田寬約 100 公尺、長超過 500 公尺；「畝產 430 公斤」代表平均每 1 畝地收成 430 公斤籽棉。`,
+      film: `<strong>地膜與滴灌帶：</strong>播種時會在土表鋪上透明塑膠薄膜（地膜）來保溫、保水，並同時在膜下埋入扁平的「滴灌帶」。水分直接從滴灌孔慢慢滲入根部，避免大水漫灌在乾燥地區蒸發浪費。`,
+      santong: `<strong>三通接頭：</strong>一種 T 字形小接頭，用來把田邊的粗輸水帶，分流接到地膜底下上百條細滴灌帶上。100 畝地就必須人工挖出 7 個出水樁、手動插接超過 1,000 個三通。`,
+      topping: `<strong>一葉一心打頂：</strong>棉花長高後，如果一直往上抽芽，養分會全被頂端莖葉搶走。技術員會看準「長出一片葉子和一個新芽（一葉一心）」的節位，將頂芽摘除或以雷射灼燒，逼養分往下送給棉桃果實。`,
+      boll: `<strong>吐絮與脫葉劑：</strong>我們穿的純棉衣服，其實是棉籽表面長出的白色纖維，棉桃裂開露出棉絮就叫「吐絮」。採收前 10 天噴灑脫葉劑讓青葉集體掉落，吐絮率才能超過 95%，機器採收時也不會捲入綠葉碎屑污染棉花。`
+    };
+
+    const stagesData = [
+      {
+        badge: `第 1 階段 ・ 3月下旬`,
+        title: `北斗導航 45° 交叉整地：新手也能開出釐米級苗床`,
+        challenge: `沒耙過的地塊充滿大土塊，會直接害播種深度不均、出苗稀落。春播前必須把上百畝硬土打碎成鬆軟苗床。`,
+        tech: `聯合整地機搭載「北斗導航」，不走傳統直線，而是與地塊邊線呈 45 度角交叉前進，碎土均勻不留死角，誤差控制在釐米級。`,
+        human: `農機自動化程度極高，連完全沒碰過農機的新手，聽完技術員講解踩油門與導航線後，第二天就能親自上陣耙地。`,
+        metrics: [
+          { val: `45° 交叉`, lbl: `最佳碎土路線` },
+          { val: `釐米級`, lbl: `北斗導航誤差` }
+        ]
+      },
+      {
+        badge: `第 2 階段 ・ 約 15 天春播窗口`,
+        title: `搶工播種與凌晨通水：七級狂風前的生死時速`,
+        challenge: `新疆春播黃金窗口只有約 15 天。好不容易播完種，預報卻稱隔天將刮 5–6 級大風（實測陣風達 7–9 級）——地膜若沒通水壓實，一陣風就會全被吹飛前功盡棄。`,
+        tech: `播種機一次完成四件事：鋪滴灌帶、覆蓋地膜、鴨嘴狀排種器戳穿薄膜種入早熟棉種、並同步壓土劃定株距行距。`,
+        human: `機器走一趟超過 30 公里，人得跟在後面走 1 公里多檢查滴灌口是否朝上。薄膜壓土失靈還得靠郭師傅十幾年經驗拿扳手微調上百回。晚上更請鄰近棉農幫忙挖 7 個出水樁、接完 1,000 多個三通，凌晨一點多才終於通水，手指全腫了。`,
+        metrics: [
+          { val: `15 天`, lbl: `春播總窗口期` },
+          { val: `1,000+ 個`, lbl: `連夜插接三通` },
+          { val: `7–9 級`, lbl: `隔日陣風威脅` }
+        ]
+      },
+      {
+        badge: `第 3 階段 ・ 4–5月`,
+        title: `倒春寒碰上雜草爆發：像打青黴素一樣先做「皮試」`,
+        challenge: `滿懷期待走進田裡，卻發現一場「倒春寒」拖慢了棉種發芽，反而是雜草瘋長——不到半平方公尺的地面就冒出 6 種完全不同的雜草。`,
+        tech: `實驗驗證過關後，立刻派出搭載北斗導航的除草拖拉機下田，精準沿著行距進行中耕除草作業。`,
+        human: `面對滿地雜草不能急著全面噴藥！因為每年種子品種與雜草抗性都不同，團隊先在「兩行棉花」做小面積除草劑試驗，等三天確認藥效安全才全面開打，就像打青黴素前先做皮膚測試。`,
+        metrics: [
+          { val: `< 0.5 m²`, lbl: `冒出 6 種不同雜草` },
+          { val: `2 行 / 3 天`, lbl: `除草劑先導皮試` }
+        ]
+      },
+      {
+        badge: `第 4 階段 ・ 4–7月`,
+        title: `22 米無人植保機與雷射打頂：科技替棉花「做減法」`,
+        challenge: `四月到七月要歷經多輪植保病蟲害防治；到了七月棉花長高，若放任頂芽繼續向上竄，養分全被葉子吃掉，底下棉鈴就長不大。`,
+        tech: `初期用 10 米以上機械臂（3 小時百畝），接著換深圳覺悟科技 22 公尺雙臂無人植保機器人（3 個來回完工）；棉株太繁盛拖拉機進不去時，植保無人機 1 小時掃完。七月打頂更用上新疆大學周建平教授團隊研發的「全球首款棉花雷射打頂機器人」，雷射鎖定灼燒頂芽，效率比人工快 10 倍以上。`,
+        human: `打頂不能亂剪，技術員要看準「一葉一心」（一片葉子帶一個新芽）的節位才能動手，讓養分精準流向果實。`,
+        metrics: [
+          { val: `22 公尺`, lbl: `無人植保雙臂寬度` },
+          { val: `1 小時`, lbl: `無人機百畝植保` },
+          { val: `10 倍+`, lbl: `雷射打頂效率提升` }
+        ]
+      },
+      {
+        badge: `第 5 階段 ・ 8–9月`,
+        title: `棉鈴膨大與脫葉催熟：讓九成五以上棉桃同時吐絮`,
+        challenge: `打頂一個多月後棉鈴飽滿膨大，但滿田綠葉會遮擋陽光影響吐絮；更麻煩的是，如果採收時葉子還綠著，機器會把綠葉碎屑一起捲進棉花，嚴重拉低品質與價格。`,
+        tech: `於採收前精準噴灑脫葉劑，讓棉株葉片統一失水捲曲並在十天後集體脫落，把光禿禿、雪白的棉絮留給採棉機。`,
+        human: `很多人誤以為白色棉絮是棉花的花朵，其實它是「棉籽表面長出的纖維」。噴完脫葉劑十天後，棉鈴吐絮率一舉突破 95%，終於迎來兩百多天等待的最後一哩路。`,
+        metrics: [
+          { val: `10 天`, lbl: `脫葉劑見效落葉` },
+          { val: `> 95%`, lbl: `棉鈴吐絮率達標` }
+        ]
+      },
+      {
+        badge: `第 6 階段 ・ 10月12日（第203天）`,
+        title: `鋼鐵巨獸六行機採收：一小時抵千人，過磅交卷`,
+        challenge: `過去人工採棉耗時極長，孩子小學時都曾進田裡幫忙；如今必須在天候變壞前快速搶收，還得應付零星未開棉桃「要不要等」的取捨。`,
+        tech: `國產六行採棉機一次收六行：分禾器扶正棉株、摘錠精細鉤出棉絮、風力分離雜質並壓實成捲。最快 15 分鐘吐出一個重約 2.5 噸的棉捲，一天可收 500 畝（相當於上千名採棉工一天的量），纖維品質接近手採。`,
+        human: `100 畝地共收成 17.5 個棉捲，老王與郭師傅再三叮囑「不要貪心等未開的零星棉桃，該收就收」，並強調務必跟車過磅稱重、時刻注意「防水防火」。最終過磅確定畝產 430 公斤、通過優質棉評級。`,
+        metrics: [
+          { val: `15 分鐘`, lbl: `最快產出 1 個棉捲` },
+          { val: `500 畝/天`, lbl: `採棉機單日效率` },
+          { val: `17.5 捲`, lbl: `百畝實收總棉捲` }
+        ]
+      }
+    ];
+
+    const techData = [
+      {
+        title: `為什麼要走「45 度斜線」而不是直來直往？`,
+        bullets: [
+          `<strong>消除死角：</strong>傳統直線行走容易在田邊地頭或翻土交界留下整片沒打碎的大土塊。`,
+          `<strong>交叉碎土更鬆軟：</strong>聯合整地機搭配北斗導航，以與地塊邊線呈 45 度角交叉前進，能把土塊切得最細、最平，形成理想苗床。`,
+          `<strong>釐米級自動對線：</strong>誤差壓在釐米等級，幾乎不用人工反覆修邊，新手上車也能開出標準田面。`
+        ],
+        svg: `
+          <svg viewBox="0 0 420 260" role="img" aria-label="北斗45度交叉整地示意圖">
+            <rect x="30" y="25" width="360" height="200" rx="10" fill="var(--surface-container-low)" stroke="var(--outline)" stroke-width="1.5"/>
+            <text x="210" y="47" text-anchor="middle" font-family="var(--font-body)" font-size="12" font-weight="700" fill="var(--on-surface-variant)">100m × 500m 棉田俯視示意</text>
+            <!-- Diagonal pass 1 -->
+            <g stroke="var(--data-2)" stroke-width="2.2" stroke-dasharray="6 4" opacity="0.75">
+              <line x1="50" y1="205" x2="170" y2="65"/>
+              <line x1="110" y1="205" x2="230" y2="65"/>
+              <line x1="170" y1="205" x2="290" y2="65"/>
+              <line x1="230" y1="205" x2="350" y2="65"/>
+            </g>
+            <!-- Diagonal pass 2 -->
+            <g stroke="var(--primary)" stroke-width="2.5">
+              <line x1="50" y1="65" x2="170" y2="205"/>
+              <line x1="110" y1="65" x2="230" y2="205"/>
+              <line x1="170" y1="65" x2="290" y2="205"/>
+              <line x1="230" y1="65" x2="350" y2="205"/>
+            </g>
+            <!-- Angle badge -->
+            <path d="M 50 205 L 95 205" stroke="var(--on-surface)" stroke-width="1.5"/>
+            <path d="M 78 205 A 28 28 0 0 0 68 184" fill="none" stroke="var(--tertiary)" stroke-width="2"/>
+            <rect x="82" y="176" width="58" height="22" rx="6" fill="var(--tertiary-container)"/>
+            <text x="111" y="191" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--on-tertiary-container)">45° 交叉</text>
+            <!-- Tractor dot -->
+            <rect x="275" y="118" width="32" height="18" rx="4" fill="var(--primary)" transform="rotate(48 291 127)"/>
+            <rect x="215" y="218" width="160" height="22" rx="6" fill="var(--primary-container)"/>
+            <text x="295" y="233" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" fill="var(--on-primary-container)">北斗定位誤差：釐米級</text>
+          </svg>
+        `
+      },
+      {
+        title: `地膜底下藏什麼？一次完成鋪帶、覆膜與種植`,
+        bullets: [
+          `<strong>保溫保墒地膜：</strong>蓋住表土鎖住春天微弱熱量與水分，並由播種機兩側覆土壓實，防風吹走。`,
+          `<strong>滴灌口必須朝上：</strong>滴灌帶若不小心擺歪或朝下，水會直接漏光且種子種不好，必須人走在地後盯緊。`,
+          `<strong>鴨嘴排種器：</strong>像鴨嘴一樣精準戳破薄膜，把早熟棉種按固定株距、行距塞進膜下土壤裡。`
+        ],
+        svg: `
+          <svg viewBox="0 0 420 260" role="img" aria-label="四合一播種機鋪膜滴灌剖面示意圖">
+            <!-- Soil cross-section -->
+            <rect x="24" y="135" width="372" height="100" rx="8" fill="var(--surface-container-high)"/>
+            <text x="40" y="220" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">鬆軟苗床土層（保溫保墒）</text>
+            <!-- Plastic mulch film -->
+            <path d="M 35 135 Q 210 123 385 135" fill="none" stroke="var(--data-4)" stroke-width="4"/>
+            <rect x="140" y="102" width="120" height="22" rx="6" fill="var(--surface-container-low)" stroke="var(--data-4)" stroke-width="1"/>
+            <text x="200" y="117" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" fill="var(--data-4)">透明保溫地膜</text>
+            <!-- Soil covering edges -->
+            <polygon points="30,136 62,136 52,124 34,124" fill="var(--tertiary)"/>
+            <polygon points="358,136 390,136 386,124 368,124" fill="var(--tertiary)"/>
+            <text x="64" y="115" font-family="var(--font-body)" font-size="11" font-weight="700" fill="var(--tertiary)">覆土壓邊防風</text>
+            <!-- Drip tape -->
+            <ellipse cx="210" cy="146" rx="18" ry="6" fill="var(--data-4)"/>
+            <line x1="210" y1="140" x2="210" y2="128" stroke="var(--primary)" stroke-width="2" stroke-dasharray="2 2"/>
+            <text x="210" y="172" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" fill="var(--on-surface)">滴灌帶（滴口須正面朝上）</text>
+            <!-- Duckbill planter -->
+            <polygon points="105,52 128,52 120,148 113,148" fill="var(--primary)"/>
+            <circle cx="116" cy="162" r="6" fill="var(--tertiary)"/>
+            <text x="116" y="42" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" fill="var(--primary)">鴨嘴狀排種器戳膜播種</text>
+            <!-- Seed #2 -->
+            <polygon points="292,52 315,52 307,148 300,148" fill="var(--primary)"/>
+            <circle cx="303" cy="162" r="6" fill="var(--tertiary)"/>
+            <text x="303" y="42" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" fill="var(--primary)">同步劃定株距行距</text>
+          </svg>
+        `
+      },
+      {
+        title: `鋼鐵巨獸怎麼做到「只抓棉絮、不傷纖維」？`,
+        bullets: [
+          `<strong>步驟 1 分禾器扶正：</strong>一次對準六行棉花，先把倒伏或歪斜的棉株溫柔扶正。`,
+          `<strong>步驟 2 摘錠細膩鉤取：</strong>高速旋轉的滾筒摘錠只鉤住蓬鬆的白色纖維摘下，盡量不扯斷棉枝。`,
+          `<strong>步驟 3 風力分離壓成捲：</strong>氣流輸送過程中把碎雜質分離出去，品質接近人工手採，最後壓實打包成 2.5 噸巨型棉捲。`
+        ],
+        svg: `
+          <svg viewBox="0 0 420 260" role="img" aria-label="六行採棉機運作流程示意圖">
+            <!-- Step 1 -->
+            <rect x="20" y="55" width="110" height="145" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)"/>
+            <text x="75" y="78" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--tertiary)">STEP 01</text>
+            <text x="75" y="98" text-anchor="middle" font-family="var(--font-body)" font-size="13" font-weight="700" fill="var(--on-surface)">分禾器扶正</text>
+            <path d="M 55 170 L 65 130 M 75 170 L 75 125 M 95 170 L 85 130" stroke="var(--primary)" stroke-width="3" stroke-linecap="round"/>
+            <text x="75" y="188" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">一次對準 6 行</text>
+
+            <!-- Arrow 1 -->
+            <path d="M 134 128 L 150 128" stroke="var(--primary)" stroke-width="2.5" marker-end="none"/>
+            <polygon points="148,122 156,128 148,134" fill="var(--primary)"/>
+
+            <!-- Step 2 -->
+            <rect x="158" y="55" width="110" height="145" rx="10" fill="var(--surface-container-low)" stroke="var(--outline-variant)"/>
+            <text x="213" y="78" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--tertiary)">STEP 02</text>
+            <text x="213" y="98" text-anchor="middle" font-family="var(--font-body)" font-size="13" font-weight="700" fill="var(--on-surface)">摘錠鉤取分離</text>
+            <circle cx="213" cy="142" r="22" fill="var(--primary-container)" stroke="var(--primary)" stroke-width="2.5" stroke-dasharray="5 3"/>
+            <circle cx="213" cy="142" r="7" fill="var(--background)" stroke="var(--primary)" stroke-width="2"/>
+            <text x="213" y="188" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--on-surface-variant)">風力帶走雜質</text>
+
+            <!-- Arrow 2 -->
+            <path d="M 272 128 L 288 128" stroke="var(--primary)" stroke-width="2.5"/>
+            <polygon points="286,122 294,128 286,134" fill="var(--primary)"/>
+
+            <!-- Step 3 -->
+            <rect x="296" y="55" width="106" height="145" rx="10" fill="var(--primary-container)"/>
+            <text x="349" y="78" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--on-primary-container)">STEP 03</text>
+            <text x="349" y="98" text-anchor="middle" font-family="var(--font-body)" font-size="13" font-weight="700" fill="var(--on-primary-container)">壓實成捲</text>
+            <rect x="322" y="120" width="54" height="40" rx="14" fill="var(--background)" stroke="var(--on-primary-container)" stroke-width="2"/>
+            <text x="349" y="144" text-anchor="middle" font-family="var(--font-label)" font-size="11" font-weight="700" fill="var(--on-primary-container)">~2.5 噸</text>
+            <text x="349" y="188" text-anchor="middle" font-family="var(--font-body)" font-size="11" font-weight="700" fill="var(--on-primary-container)">最快 15 分鐘 1 捲</text>
+          </svg>
+        `
+      }
+    ];
+
+    function jumpToSection(id) {
+      const target = document.getElementById(id);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function selectGlossary(key, btn) {
+      const output = document.getElementById('glossary-output');
+      const allBtns = document.querySelectorAll('.glossary-btn');
+      allBtns.forEach(function (el) {
+        el.setAttribute('aria-pressed', 'false');
+      });
+      if (btn) btn.setAttribute('aria-pressed', 'true');
+      if (output && glossaryData[key]) {
+        output.innerHTML = glossaryData[key];
+      }
+    }
+
+    let currentStage = 0;
+    function selectStage(index) {
+      if (index < 0 || index >= stagesData.length) return;
+      currentStage = index;
+
+      for (let i = 0; i < stagesData.length; i++) {
+        const tab = document.getElementById('tab-' + i);
+        if (tab) {
+          if (i === index) {
+            tab.classList.add('is-active');
+            tab.setAttribute('aria-selected', 'true');
+          } else {
+            tab.classList.remove('is-active');
+            tab.setAttribute('aria-selected', 'false');
+          }
+        }
+      }
+
+      const panel = document.getElementById('stage-detail');
+      const d = stagesData[index];
+      if (!panel || !d) return;
+
+      const metricsHtml = d.metrics.map(function (m) {
+        return `<div class="mini-metric">
+          <span class="mini-metric-val mono-num">${m.val}</span>
+          <span class="mini-metric-lbl">${m.lbl}</span>
+        </div>`;
+      }).join('');
+
+      panel.innerHTML = `
+        <div class="stage-detail-top">
+          <div>
+            <span class="stage-badge">${d.badge}</span>
+            <h3 style="margin-top: var(--space-sm);">${d.title}</h3>
+          </div>
+          <div class="stage-controls">
+            <button type="button" class="btn btn-secondary" ${index === 0 ? 'disabled' : ''} onclick="selectStage(${index - 1})">上一階段</button>
+            <button type="button" class="btn btn-primary" ${index === stagesData.length - 1 ? 'disabled' : ''} onclick="selectStage(${index + 1})">下一階段</button>
+          </div>
+        </div>
+        <div class="stage-pillars">
+          <div class="pillar-box">
+            <span class="pillar-tag">遇到的天災與難題</span>
+            <p>${d.challenge}</p>
+          </div>
+          <div class="pillar-box is-tech">
+            <span class="pillar-tag">現代農機解法</span>
+            <p>${d.tech}</p>
+          </div>
+          <div class="pillar-box is-human">
+            <span class="pillar-tag">老農經驗與現場代價</span>
+            <p>${d.human}</p>
+          </div>
+        </div>
+        <div class="stage-metrics-row">${metricsHtml}</div>
+      `;
+    }
+
+    function selectTech(index) {
+      if (index < 0 || index >= techData.length) return;
+      for (let i = 0; i < techData.length; i++) {
+        const tab = document.getElementById('tech-btn-' + i);
+        if (tab) {
+          if (i === index) {
+            tab.classList.add('is-active');
+            tab.setAttribute('aria-selected', 'true');
+          } else {
+            tab.classList.remove('is-active');
+            tab.setAttribute('aria-selected', 'false');
+          }
+        }
+      }
+      const stageEl = document.getElementById('tech-svg-stage');
+      const copyEl = document.getElementById('tech-copy');
+      const item = techData[index];
+      if (!stageEl || !copyEl || !item) return;
+
+      stageEl.innerHTML = item.svg;
+      const bulletsHtml = item.bullets.map(function (b) {
+        return `<li>${b}</li>`;
+      }).join('');
+      copyEl.innerHTML = `
+        <h3>${item.title}</h3>
+        <ul class="tech-bullets">${bulletsHtml}</ul>
+      `;
+    }
+
+    function clampArea(val) {
+      let num = parseInt(val, 10);
+      if (isNaN(num)) num = 100;
+      if (num < 10) num = 10;
+      if (num > 2000) num = 2000;
+      return num;
+    }
+
+    function updateSimulator(areaMu) {
+      const tonsEl = document.getElementById('sim-tons');
+      const rollsEl = document.getElementById('sim-rolls');
+      const hoodiesEl = document.getElementById('sim-hoodies');
+      const daysEl = document.getElementById('sim-days');
+      const workersEl = document.getElementById('sim-workers');
+      const teesEl = document.getElementById('sim-tees');
+
+      const totalKg = areaMu * 430;
+      const totalTons = totalKg / 1000;
+      const rolls = (areaMu / 100) * 17.5;
+      const hoodies = Math.round((totalTons / 2) * 700);
+      const pickerDays = areaMu / 500;
+      const workersReplaced = Math.round((areaMu / 500) * 1000);
+      const tees = Math.round((areaMu / 100) * 1000);
+
+      if (tonsEl) tonsEl.textContent = totalTons.toFixed(1) + ' 噸';
+      if (rollsEl) rollsEl.textContent = rolls.toFixed(1);
+      if (hoodiesEl) hoodiesEl.textContent = hoodies.toLocaleString('zh-Hant') + ' 件';
+      if (daysEl) daysEl.textContent = pickerDays.toFixed(2) + ' 天';
+      if (workersEl) workersEl.textContent = workersReplaced.toLocaleString('zh-Hant');
+      if (teesEl) teesEl.textContent = tees.toLocaleString('zh-Hant') + '+ 個';
+    }
+
+    function syncFromSlider(val) {
+      const numInput = document.getElementById('area-number');
+      const clamped = clampArea(val);
+      if (numInput) numInput.value = clamped;
+      updateSimulator(clamped);
+    }
+
+    function syncFromNumber(val) {
+      const sliderInput = document.getElementById('area-slider');
+      const clamped = clampArea(val);
+      if (sliderInput) sliderInput.value = clamped;
+      updateSimulator(clamped);
+    }
+
+    function setAreaPreset(mu) {
+      const sliderInput = document.getElementById('area-slider');
+      const numInput = document.getElementById('area-number');
+      if (sliderInput) sliderInput.value = mu;
+      if (numInput) numInput.value = mu;
+      updateSimulator(mu);
+    }
+
+    const quizExplanations = [
+      `答對了！因為隔天將刮起 5–9 級大風，沒通水固定並壓實的地膜會被吹走，所以團隊只能徹夜搶工接完一千多個三通。`,
+      `完全正確！「一葉一心」打頂把養分集中送進棉鈴果實；噴脫葉劑讓綠葉提前脫落，才能提升吐絮率並確保機採棉花純淨無碎屑。`,
+      `沒錯！2026 年夏天受聖嬰現象高溫影響導致部分棉花授粉失敗，加上春季倒春寒與地頭管理細節，使畝產停在 430 公斤（仍通過優質棉評級）。`
+    ];
+
+    function checkQuiz(qIdx, isCorrect, btnEl) {
+      const fb = document.getElementById('quiz-fb-' + qIdx);
+      if (!btnEl || !fb) return;
+      const parent = btnEl.parentElement;
+      if (parent) {
+        const siblings = parent.querySelectorAll('.quiz-opt');
+        siblings.forEach(function (s) {
+          s.classList.remove('is-correct', 'is-wrong');
+        });
+      }
+      if (isCorrect) {
+        btnEl.classList.add('is-correct');
+        fb.textContent = quizExplanations[qIdx];
+        fb.style.color = 'var(--positive)';
+      } else {
+        btnEl.classList.add('is-wrong');
+        fb.textContent = `再想一下喔！可以往「天候風險、農藝原理或天災因素」回頭看看。`;
+        fb.style.color = 'var(--tertiary)';
+      }
+    }
+
+    function initScrollReveal() {
+      const nodes = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        nodes.forEach(function (n) { n.classList.add('is-visible'); });
+        return;
+      }
+      const io = new IntersectionObserver(function (entries, observer) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      nodes.forEach(function (n) { io.observe(n); });
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      selectStage(0);
+      selectTech(0);
+      updateSimulator(100);
+      initScrollReveal();
+    });
+  </script>
+</body>
+</html>

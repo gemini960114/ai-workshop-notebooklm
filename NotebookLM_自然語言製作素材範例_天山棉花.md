@@ -94,6 +94,8 @@ AI 應該會找出以下問題。如果有漏掉的，直接告訴它補上：
 做一份給一般大眾看的重點報告。
 ```
 
+成品範例：[線上閱讀或下載報告](https://gemini960114.github.io/ai-workshop-notebooklm/examples#報告)
+
 ### 4.5 簡報
 
 ```text
@@ -103,6 +105,8 @@ AI 應該會找出以下問題。如果有漏掉的，直接告訴它補上：
 ```
 
 解說角色請用自己設計的原創造型。知名動漫角色有版權，不要要求工具仿畫。
+
+成品範例：[看 10 頁簡報](https://gemini960114.github.io/ai-workshop-notebooklm/examples#簡報)
 
 ### 4.6 把簡報改成可編輯版本
 
@@ -125,6 +129,8 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 - 人物和背景仍是圖片，不能單獨移動；可以編輯的是文字和圖表。
 - 這一步在自己的電腦上處理，不會用到 NotebookLM 額度。
 - 完成後請自己用 PowerPoint 開啟，點幾處文字並播放一次。
+
+成品範例：[下載可編輯版簡報](https://gemini960114.github.io/ai-workshop-notebooklm/examples#簡報)
 
 ### 4.7 語音摘要
 
@@ -149,6 +155,8 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 用「深入探索」格式做一集雙人 podcast，讓兩位主持人熱烈討論來源中的重點和故事。
 讓完全不懂這個主題的人也聽得津津有味。
 ```
+
+成品範例：[聽雙人 podcast](https://gemini960114.github.io/ai-workshop-notebooklm/examples#範例-a雙人-podcast)
 
 #### 沉浸式（BETA 版）怎麼做
 
@@ -186,6 +194,8 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 
 廣播劇的對白是 AI 改編的，不是當事人原話。公開分享時請註明。
 
+成品範例：[聽廣播劇](https://gemini960114.github.io/ai-workshop-notebooklm/examples#範例-d多角色廣播劇)
+
 #### 把網頁做好的語音抓回來
 
 範例 B、C、D 在網頁按下「生成」後，把這段貼給 AI agent，由它下載：
@@ -212,6 +222,8 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 做一張直式資訊圖表，讓人一眼看懂整個過程和最後的成果。
 ```
 
+成品範例：[看資訊圖表](https://gemini960114.github.io/ai-workshop-notebooklm/examples#資訊圖表)
+
 ### 4.9 心智圖、學習卡與測驗
 
 ```text
@@ -234,6 +246,8 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 
 未滿 18 歲不能選視覺風格，請拿掉「水彩風格的」。
 
+成品範例：[看水彩風格影片](https://gemini960114.github.io/ai-workshop-notebooklm/examples#影片)
+
 ### 4.11 漫畫（網頁操作）
 
 1. 在「工作室」選「漫畫」。
@@ -246,6 +260,8 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 ```
 
 需要時補上 `rules.txt` 的重要規則。漫畫的對白和畫面是 AI 改編的，做完請對照來源檢查。角色請用原創造型。
+
+成品範例：[看 12 頁漫畫](https://gemini960114.github.io/ai-workshop-notebooklm/examples#漫畫)
 
 ### 4.12 網站（網頁操作）
 
@@ -274,6 +290,8 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 ```
 
 這一步在自己的電腦上處理，不會用到 NotebookLM 額度。
+
+成品範例：[開啟網站和網頁簡報](https://gemini960114.github.io/ai-workshop-notebooklm/examples#網站與網頁簡報)
 
 ### 4.13 網頁上可以調整的設定
 

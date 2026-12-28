@@ -48,3 +48,43 @@
     max-width: 760px;
   }
 }
+
+/* 成品範例 */
+.vp-doc audio,
+.vp-doc video {
+  display: block;
+  width: 100%;
+}
+
+.vp-doc video {
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+}
+
+.example-strip {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+}
+
+.example-strip a {
+  flex: 0 0 min(85%, 480px);
+  scroll-snap-align: start;
+}
+
+.example-strip img,
+.example-poster {
+  height: auto;
+  border-radius: 8px;
+}
+
+.example-poster {
+  width: min(100%, 360px);
+}
+
+.example-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}

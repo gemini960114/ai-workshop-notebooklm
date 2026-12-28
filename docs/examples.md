@@ -1,0 +1,97 @@
+---
+outline: 2
+---
+
+<script setup>
+import { withBase } from 'vitepress'
+const f = (name) => withBase(`/examples/${name}`)
+const pages = (kind, n) => Array.from({ length: n }, (_, i) => f(`preview/${kind}-${String(i + 1).padStart(2, '0')}.webp`))
+</script>
+
+# 成品範例
+
+這些素材都用[範例資料](https://github.com/gemini960114/ai-workshop-notebooklm/blob/main/source.txt)和這份教學的提示詞做成，可以直接觀看或下載。同樣的提示詞，每次做出來的成品都會不同，你的結果不會和這裡一樣。
+
+::: warning 這是 AI 產生的原始成品
+內容沒有逐一修正，可能有錯，請不要直接引用。你可以拿它和範例資料對照，練習找出錯誤。語音、漫畫的對白由 AI 改編，不是當事人原話。
+:::
+
+## 報告
+
+一份給一般大眾看的重點報告。[怎麼做](./guide/report-slides#44-報告)
+
+<p class="example-links">
+  <a :href="withBase('/examples-report')">線上閱讀</a>
+  <a :href="f('report.md')" download="天山棉花重點報告.md">下載 Markdown（12 KB）</a>
+</p>
+
+## 簡報
+
+10 頁手繪繪本風簡報，由原創角色「沙沙」帶路。下圖是 NotebookLM 的原始版本，可以左右滑動，點圖放大。[怎麼做](./guide/report-slides#45-簡報)
+
+<div class="example-strip" tabindex="0" aria-label="簡報預覽，可左右捲動">
+  <a v-for="(src, i) in pages('slide', 10)" :key="src" :href="src" target="_blank"><img :src="src" :alt="`簡報第 ${i + 1} 頁`" width="1280" height="720" loading="lazy"></a>
+</div>
+
+<p class="example-links">
+  <a :href="f('slides.pptx')" download="跟著沙沙去種棉.pptx">下載原始版（15.7 MB，每頁是一張圖）</a>
+  <a :href="f('slides-editable.pptx')" download="跟著沙沙去種棉_可編輯版.pptx">下載可編輯版（11.9 MB，文字可以改）</a>
+</p>
+
+## 語音摘要
+
+### 範例 A：雙人 podcast
+
+「菜鳥挑戰天山種棉花」，深入探索格式，約 14 分鐘。[怎麼做](./guide/audio#範例-a深入探索雙人-podcast)
+
+<audio controls preload="none" :src="f('audio-deep-dive.m4a')"></audio>
+
+<p class="example-links"><a :href="f('audio-deep-dive.m4a')" download="菜鳥挑戰天山種棉花.m4a">下載 M4A（10.5 MB）</a></p>
+
+### 範例 D：多角色廣播劇
+
+「強風前夕的百畝棉田夜」，沉浸式格式，約 5 分鐘。[怎麼做](./guide/audio#範例-d沉浸式多角色廣播劇)
+
+<audio controls preload="none" :src="f('audio-drama.m4a')"></audio>
+
+<p class="example-links"><a :href="f('audio-drama.m4a')" download="強風前夕的百畝棉田夜.m4a">下載 M4A（4.6 MB）</a></p>
+
+## 資訊圖表
+
+一張直式圖，從播種看到收成。[怎麼做](./guide/charts-quiz#48-資訊圖表)
+
+<a :href="f('infographic.png')" target="_blank"><img class="example-poster" :src="f('preview/infographic.webp')" alt="天山腳下 100 畝棉花種植全紀錄資訊圖表" width="900" height="1600" loading="lazy"></a>
+
+<p class="example-links"><a :href="f('infographic.png')" download="天山棉花資訊圖表.png">下載 PNG（4.9 MB）</a></p>
+
+## 影片
+
+水彩風格的說明影片「天山腳下的棉花奇蹟」，約 6 分半。[怎麼做](./guide/video-comic-web#410-影片摘要)
+
+<video controls preload="none" playsinline :src="f('video.mp4')" :poster="f('preview/video.webp')"></video>
+
+<p class="example-links"><a :href="f('video.mp4')" download="天山腳下的棉花奇蹟.mp4">下載 MP4（36 MB）</a></p>
+
+## 漫畫
+
+「搶在狂風前通水救棉田」，共 12 頁，可以左右滑動，點圖放大。[怎麼做](./guide/video-comic-web#411-漫畫網頁操作)
+
+<div class="example-strip" tabindex="0" aria-label="漫畫預覽，可左右捲動">
+  <a v-for="(src, i) in pages('comic', 12)" :key="src" :href="src" target="_blank"><img :src="src" :alt="`漫畫第 ${i + 1} 頁`" width="1280" height="720" loading="lazy"></a>
+</div>
+
+<p class="example-links">
+  <a :href="f('comic.pdf')" target="_blank">線上看 PDF</a>
+  <a :href="f('comic.pdf')" download="搶在狂風前通水救棉田.pdf">下載 PDF（16 MB）</a>
+</p>
+
+## 網站與網頁簡報
+
+同一份內容的兩種樣子：NotebookLM 做的長網頁，以及請 AI agent 改成的翻頁版（用 ← → 鍵翻頁）。[怎麼做](./guide/video-comic-web#412-網站網頁操作)
+
+<p class="example-links">
+  <a :href="f('website.html')" target="_blank">開啟網站</a>
+  <a :href="f('web-slides.html')" target="_blank">開啟網頁簡報</a>
+  <a :href="f('website.html')" download="天山棉花網站.html">下載網站</a>
+  <a :href="f('web-slides.html')" download="天山棉花網頁簡報.html">下載網頁簡報</a>
+</p>
