@@ -105,7 +105,7 @@ uv run notebooklm auth check --test
 ```text
 先在本機檢查 source.txt 有沒有錯，把問題整理成 rules.txt 讓我確認。
 確認後先建立 NotebookLM 筆記本「天山棉花 203 天」（已經有同名的就沿用），再上傳 source.txt，
-最後生成一份給一般大眾看的重點報告，並遵守 rules.txt 的規則。
+最後生成一份給一般大眾看的重點報告。
 ```
 
 接下來的簡報、語音和可編輯 PowerPoint，請看 [自然語言範例](NotebookLM_自然語言製作素材範例_天山棉花.md)。
