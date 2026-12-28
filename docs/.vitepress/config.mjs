@@ -36,6 +36,11 @@ export default defineConfig({
   },
   // 中文放在根路徑，就是預設語言；之後要加英文版，在這裡新增 en 即可。
   locales: { root: { label: '繁體中文', lang: 'zh-TW' } },
+  // 「練習成果」是靜態網頁，上一頁／下一頁要跳過它
+  transformPageData({ relativePath, frontmatter }) {
+    if (relativePath === 'examples.md') frontmatter.next = { text: '快速安裝', link: '/guide/setup' }
+    if (relativePath === 'guide/setup.md') frontmatter.prev = { text: '成品範例', link: '/examples' }
+  },
   themeConfig: {
     nav: [
       { text: '首頁', link: '/' },
