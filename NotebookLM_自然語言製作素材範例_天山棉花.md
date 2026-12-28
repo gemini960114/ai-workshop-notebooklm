@@ -130,12 +130,36 @@ source.txt 保持原樣，不要修改；rules.txt 不用上傳，製作素材�
 
 ### 4.6 把簡報改成可編輯版本
 
-NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字。把檔案交給 AI agent，用一段話說明即可，不需要另外安裝 skill：
+NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字。可以請 AI agent 重做成能編輯的版本，分兩步。
+
+#### 先安裝 pptx skill（只做一次）
+
+這是 Anthropic 公開的 skill，教 AI agent 怎麼製作和檢查 PowerPoint。把這段貼給 AI agent：
 
 ```text
-把 output/cotton.pptx 重做成文字和圖表都可以編輯的 PowerPoint，插圖和版面維持原樣。
-另存新檔，完成後逐頁檢查畫面。
+請從 https://github.com/anthropics/skills 下載 skills/pptx 這個 skill，安裝到目前這個專案。
+同時放到 .claude/skills/pptx 和 .agents/skills/pptx，已經有的話不要覆蓋。
+只安裝這一個，完成後確認兩個資料夾裡都有 SKILL.md。
 ```
+
+裝好後**重新開啟 AI agent**，它才讀得到新的 skill。
+
+#### 重做成可編輯的簡報
+
+```text
+使用 pptx skill，把 output/cotton.pptx 重做成文字和圖表都可以編輯的 PowerPoint，插圖和版面維持原樣。
+把圖上原本的文字清乾淨，不要留下殘影，也不要裁切插圖。
+另存新檔，完成後把每頁轉成圖片，和原檔並排對照，有問題就修正。
+```
+
+AI agent 大致會這樣做，需要的工具會自己準備：
+
+| 步驟              | 可用的工具                | 做什麼                                       |
+| ----------------- | ------------------------- | -------------------------------------------- |
+| 1. 取出原圖       | python-pptx               | 取出每頁的整張圖片                           |
+| 2. 清掉圖上的字   | OpenCV                    | 連文字邊緣一起清掉，再用周圍的底色補平       |
+| 3. 放上可編輯文字 | python-pptx、Pillow       | 照原本的位置、大小和顏色放回文字             |
+| 4. 檢查畫面       | PowerPoint 或 LibreOffice | 轉成圖片，和原檔對照                         |
 
 想要更多效果，再補一句：
 
