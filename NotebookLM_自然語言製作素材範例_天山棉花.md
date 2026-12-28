@@ -12,7 +12,7 @@
 
 ## 1. 準備專案（只做一次）
 
-**已照 [README](README.md) 完成安裝的人，請直接跳到 [4.1 建立筆記本](#41-建立筆記本並上傳來源)。** 環境、skill、規則和來源檔 `source.txt`（種棉影片逐字稿的重點摘要，由作者以 AI 整理）都準備好了，在 `ai-workshop-notebooklm` 資料夾開啟 AI agent 就能開始。
+**已照 [README](README.md) 完成安裝的人，請直接跳到 [4.1 建立筆記本](#41-建立筆記本並上傳來源)。** 環境、skill、規則和來源檔 `source.txt`（種棉影片逐字稿的重點摘要，由作者以 AI 整理）都準備好了，在剛下載的專案資料夾開啟 AI agent 就能開始。
 
 想從空資料夾建立自己的專案，請照[安裝與登入指南](NotebookLM_安裝與登入指南.md)的方式 C1 安裝並登入，再做這三件事：
 
@@ -300,7 +300,9 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 - 需年滿 18 歲，而且要有這本筆記本的編輯權限。
 - 分享前先檢查文字、數字和**頁尾的資料來源名稱**，並確認來源的使用授權。
 - **分享連結時要小心**：對方必須能存取**完整的筆記本**，等於連來源資料也一起分享。只想分享網站時，把下載到 `output/` 的檔案傳給對方就好。
-- **改用網頁操作**：在「工作室」選「網站」，語言選「中文（繁體）」，貼上同一段文字和 `rules.txt` 的重要規則，再按「生成」。完成後在「更多」選「下載」。
+- **改用網頁操作**：兩種做法選一種，完成後都在「工作室」開啟，或在「更多」選「下載」。
+  - 在「對話」面板輸入「製作網站」，再貼上同一段文字和 `rules.txt` 的重要規則（Google 說明頁的做法）。
+  - 在「工作室」選「網站」，語言選「中文（繁體）」，貼上同樣的內容，再按「生成」。
 - 要公開分享連結或管理存取權限，必須使用個人帳戶，而且是筆記本的擁有者或編輯者。
 
 詳細說明請看 [Google 的網站說明](https://support.google.com/gemininotebook/answer/18945748?hl=zh-Hant)。
@@ -327,13 +329,20 @@ NotebookLM 下載的 PPTX，每頁其實是一整張圖片，不能直接改字�
 | 報告     | 格式：互動式或文件；範本：學習總覽或重點摘要                           |
 | 簡報     | 格式：詳細簡報（自己閱讀）或簡報投影片（上台報告）；長度           |
 | 語音摘要 | 格式：深入探索、摘要或沉浸式；長度（沉浸式為 5 到 40 分鐘）        |
-| 影片摘要 | 格式：精簡（直式）或說明影片（橫式）                               |
+| 影片摘要 | 格式：精簡（直式，Google 說明頁稱「簡短影片」）、說明影片（橫式）或電影級；視覺風格（只有說明影片能選） |
 | 資訊圖表 | 方向、視覺風格（可愛、黏土、手繪筆記、動漫風等）、詳細程度         |
 | 心智圖   | 只有語言和來源，重點寫在文字框                                     |
 | 學習卡   | 卡片數量、難易度、是否包含圖片                                     |
 | 測驗     | 問題數量、難易度、是否包含圖片、問題類型（選擇、填空、簡答）       |
 | 漫畫     | 視覺風格、格式（方向）、長度                                       |
 | 網站     | 只有語言和來源，想要的功能寫在文字框                               |
+
+影片摘要的限制：
+
+- **視覺風格**（例如水彩）限年滿 18 歲。
+- **電影級**限年滿 18 歲，而且只支援英文，本教學用不到。
+
+詳細說明請看 [Google 的影片摘要說明](https://support.google.com/gemininotebook/answer/16454555?hl=zh-Hant)。
 
 做簡報時可以打開「檢查投影片大綱」，先看過並修改大綱再製作，減少重做。
 
@@ -405,6 +414,11 @@ uv run notebooklm source add source.txt --type file -n NB_ID --json
 
 ```bash
 uv run notebooklm source wait SOURCE_ID -n NB_ID
+```
+
+提問會用到額度，先確認再執行：
+
+```bash
 uv run notebooklm ask "列出重要日期、數字與單位" -n NB_ID
 ```
 
@@ -435,6 +449,8 @@ uv run notebooklm generate infographic --prompt-file prompts/infographic.txt --o
 uv run notebooklm generate flashcards "挑出最重要的名詞和數字" --language zh_Hant -n NB_ID --json
 uv run notebooklm generate video --prompt-file prompts/video.txt --style watercolor --language zh_Hant -n NB_ID --json
 ```
+
+影片的視覺風格限年滿 18 歲，未滿 18 歲請拿掉 `--style watercolor`。
 
 **步驟 5：等待完成並下載**
 
